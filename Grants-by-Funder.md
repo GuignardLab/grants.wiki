@@ -2,7 +2,7 @@
 
 | Funder | Calls | Open/Upcoming |
 | --- | --- | --- |
-| [ANR](#anr) | 62 | 16 |
+| [ANR](#anr) | 63 | 17 |
 | [INCa](#inca) | 17 | 1 |
 | [ADEME](#ademe) | 12 | 1 |
 | [ANRS-MIE](#anrs-mie) | 6 | 3 |
@@ -38,6 +38,7 @@
 | 🟢 Open | [France 2030 - PEPR MOBIDEC : "Digitalisation et décarbonation des mobilités" - Appel à projets – 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1990) | 01 Jul 2026 | 17 Sep 2026 11:00 |
 | 🟢 Open | [LabCom 2026 - Laboratoires communs organismes de recherche publics – PME, ETI et Start up](https://www.appelsprojetsrecherche.fr/appel/1-anr-1928) | 23 Dec 2025 | 22 Sep 2026 17:00 |
 | 🟢 Open | [Appel à projets de l’initiative PRIMA 2026 - Partenariat pour la recherche et l'innovation dans la région méd…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1974) | 12 May 2026 | 29 Sep 2026 13:00 |
+| 🟢 Open | [AAPG - Appel à projets générique 2027](https://www.appelsprojetsrecherche.fr/appel/1-anr-1991) | 16 Jul 2026 | 13 Oct 2026 17:00 |
 | 🟢 Open | [France 2030 - PEPR PROPSY – "Psychiatrie de précision" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1985) | 24 Jun 2026 | 15 Oct 2026 11:00 |
 | 🟠 Upcoming | [Pré-annonce : Appel à projets Transnational Conjoint Water4All 2026 "Gestion durable des ressources en eau"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1986) | 08 Sep 2026 | 10 Nov 2026 14:00 |
 | 🟠 Upcoming | [Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (Bi…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1983) | 09 Sep 2026 | 16 Nov 2026 13:00 |

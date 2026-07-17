@@ -7,8 +7,8 @@ Funding opportunities for a research lab based in **France**, in three categorie
 Project & team funding (agencies, foundations, EU).
 
 - [Major grant programmes & databases](Grant-Programmes) — curated starting points (ERC, ANR, Horizon Europe, HFSP, foundations, aggregators)
-- [Open & upcoming calls](Open-Calls) — 54 live calls, auto-updated
-- [All grants](All-Grants) — full list of 136 calls
+- [Open & upcoming calls](Open-Calls) — 55 live calls, auto-updated
+- [All grants](All-Grants) — full list of 137 calls
 - [Grants by funder](Grants-by-Funder) — grouped by the 23 funders
 - [Closed calls](Closed-Calls) — past calls, to anticipate recurring ones
 
@@ -25,4 +25,4 @@ Doctoral funding to do a PhD in France or a doctoral stay abroad.
 - [PhD fellowships](PhD-Fellowships)
 
 ---
-*The **Grants** call lists are auto-generated from [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) (136 calls, 54 active — refreshed 17 Jul 2026). The programme, postdoc and PhD pages are hand-curated. Regenerate the call lists with `python3 update_wiki.py`.*
+*The **Grants** call lists are auto-generated from [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) (137 calls, 55 active — refreshed 17 Jul 2026). The programme, postdoc and PhD pages are hand-curated. Regenerate the call lists with `python3 update_wiki.py`.*
