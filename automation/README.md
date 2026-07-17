@@ -1,8 +1,18 @@
 # Automating the weekly wiki refresh
 
-`update_wiki.py` regenerates the grants call lists from
-[appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/). To run it
-automatically every week, pick **one** of the two options below.
+The wiki has two generators:
+
+- **`update_wiki.py`** — regenerates the dated call lists (Home, Open/All/Closed
+  calls, by funder, sidebar) from
+  [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/). This is
+  the one worth running **weekly** (calls change often).
+- **`build_grant_pages.py`** — regenerates the curated `Grant-Programmes.md`
+  index and one `Grant-*.md` page per grant programme from the hand-maintained
+  dataset inside that script. Run it **manually** whenever you edit a grant's
+  info (amounts/timing change roughly yearly, so no schedule is needed).
+
+Neither generator touches the other's pages. To automate the weekly `update_wiki.py`
+run, pick **one** of the two options below.
 
 ## Option A — GitHub Actions (recommended, runs in the cloud)
 

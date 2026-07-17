@@ -1,49 +1,58 @@
 # Grant programmes & databases
 
-Curated starting points for **project and team funding** open to a lab based in **France** — the recurring flagship programmes plus the databases where new calls appear. For the live, dated list of calls, see [Open & upcoming calls](Open-Calls) and [All grants](All-Grants) (auto-generated from [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/)).
+Curated **project & team funding** for a lab based in **France** — each programme links to its own page with eligibility, amounts, timing and how to apply. For the live, dated list of calls, see [Open & upcoming calls](Open-Calls) and [All grants](All-Grants) (auto-generated from [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/)).
 
-> ⚠️ Deadlines shift every year — always confirm on the official page. Amounts and durations are indicative.
+> ⚠️ Deadlines shift every year — always confirm on the official page.
 
 ## 🇪🇺 European & international programmes
 
-| Programme | Funder | For | Amount / duration | Notes |
-| --- | --- | --- | --- | --- |
-| [ERC Starting Grant](https://erc.europa.eu/apply-grant/starting-grant) | European Research Council | PI 2–7 y after PhD | up to €1.5M / 5 y | Frontier research, bottom-up; annual call (~autumn) |
-| [ERC Consolidator Grant](https://erc.europa.eu/apply-grant/consolidator-grant) | ERC | PI 7–12 y after PhD | up to €2M / 5 y | Annual call |
-| [ERC Advanced Grant](https://erc.europa.eu/apply-grant/advanced-grant) | ERC | Established leaders | up to €2.5M / 5 y | Annual call |
-| [ERC Synergy Grant](https://erc.europa.eu/apply-grant/synergy-grant) | ERC | 2–4 PIs together | up to €10M / 6 y | Collaborative frontier research |
-| [Horizon Europe (Pillar II clusters)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/programmes/horizon) | European Commission | Consortia | varies | Health, Climate, Digital… via the EU Funding & Tenders Portal |
-| [MSCA Staff Exchanges / Doctoral Networks / COFUND](https://marie-sklodowska-curie-actions.ec.europa.eu/) | European Commission | Networks & training | varies | Structuring/mobility funding (see also fellowship pages) |
-| [HFSP Research Grants](https://www.hfsp.org/funding/hfsp-funding/research-grants) | Human Frontier Science Program | Intl. interdisciplinary teams | up to $400k/y / 3 y | Teams must be multi-country; life sciences (HFSP is based in Strasbourg) |
-| [Chan Zuckerberg Initiative](https://chanzuckerberg.com/science/programs-resources/) | CZI | Life-science & open-science projects | varies | Many RFAs open internationally |
-| [Wellcome Trust](https://wellcome.org/grant-funding/schemes) | Wellcome | Health & discovery research | varies | Several schemes open to non-UK / French-based researchers |
-| [Volkswagen Foundation](https://www.volkswagenstiftung.de/en) | VolkswagenStiftung | Interdisciplinary, high-risk | varies | Several initiatives open internationally |
-| [ERA-NET / European partnership calls](https://www.appelsprojetsrecherche.fr/) | Various (via ANR etc.) | Transnational consortia | varies | Biodiversa+, Water4All, JPIs… surfaced in the [call lists](Open-Calls) |
+| Programme | Funder | Amount | Timing |
+| --- | --- | --- | --- |
+| [ERC Starting Grant](Grant-ERC-Starting-Grant) | European Research Council (ERC) | up to €1.5M (+ up to €1M for eligible extra costs) | One call per year, deadline usually early autumn |
+| [ERC Consolidator Grant](Grant-ERC-Consolidator-Grant) | European Research Council (ERC) | up to €2M (+ up to €1M extra) | Annual call |
+| [ERC Advanced Grant](Grant-ERC-Advanced-Grant) | European Research Council (ERC) | up to €2.5M (+ up to €1M extra) | Annual call |
+| [ERC Synergy Grant](Grant-ERC-Synergy-Grant) | European Research Council (ERC) | up to €10M (+ up to €4M extra) | Annual call |
+| [Horizon Europe (Pillar II)](Grant-Horizon-Europe-Pillar-II) | European Commission | Varies by topic (often €2–10M per consortium) | Rolling topic-based calls with fixed cut-offs (see the work programmes) |
+| [MSCA (team-level actions)](Grant-MSCA-team-level-actions) | European Commission | Varies (Doctoral Networks, Staff Exchanges, COFUND) | Annual calls per action |
+| [HFSP Research Grants](Grant-HFSP-Research-Grants) | Human Frontier Science Program (Strasbourg) | up to ~$400k per team per year | Annual cycle — letter of intent ~spring |
+| [ERA-NET & European partnership calls](Grant-ERA-NET-European-partnership-calls) | European partnerships (via ANR & others) | Varies | Regular transnational joint calls |
 
 ## 🇫🇷 French agencies & national programmes
 
-| Programme | Funder | For | Amount / duration | Notes |
-| --- | --- | --- | --- | --- |
-| [ANR – AAPG (Appel à projets générique)](https://anr.fr/en/) | Agence Nationale de la Recherche | All fields, JCJC / PRC / PRCE | varies | The main annual French call; pre-proposals usually autumn |
-| [ANR – other instruments](https://anr.fr/en/anrs-role-in-research/values-and-commitments/funding-instruments/) | ANR | France 2030 PEPR, MRSEI, ASTRID, LabCom, Chaires IA… | varies | Many appear in the [call lists](Open-Calls) |
-| [ATIP-Avenir](https://www.fondationbs.org/en/what-we-do/life-sciences/atip-avenir-program) | CNRS / Inserm (+ Bettencourt Schueller) | Young PI moving/returning to France | €300k / 3 y + support | Team-creation package; annual call |
-| [Inserm calls](https://www.inserm.fr/) | Inserm | Biomedical | varies | Incl. international & translational programmes |
-| [INCa](https://www.e-cancer.fr/) | Institut National du Cancer | Cancer research | varies | Many calls in the [call lists](Open-Calls) |
-| [ADEME](https://www.ademe.fr/) | ADEME | Energy / environment | varies | Ecological transition research |
-| [Regional programmes](https://www.appelsprojetsrecherche.fr/) | Régions (AURA, Pays de la Loire…) | Regional labs | varies | See [Grants by funder](Grants-by-Funder) |
-
-## 🏛️ French foundations & charities (life sciences)
-
-| Programme | Funder | For | Notes |
+| Programme | Funder | Amount | Timing |
 | --- | --- | --- | --- |
-| [FRM – Équipes / Amorçage de jeunes équipes](https://www.frm.org/en/programmes) | Fondation pour la Recherche Médicale | Established & emerging teams | ~400 projects/year; biology & health |
-| [Fondation Bettencourt Schueller – Impulscience](https://www.fondationbs.org/en/what-we-do/life-sciences/impulscience) | Bettencourt Schueller | Mid-career life-science PIs | Long-term freedom-of-research support |
-| [Fondation Fyssen – Research Grants](https://www.fondationfyssen.fr/en/our-actions/research-grants/) | Fondation Fyssen | PI 3–10 y post-PhD, autonomous team in France | up to €100k / 1 y; behaviour/cognition, neuro, ethology, anthropology |
-| [Fondation ARC](https://www.fondation-arc.org/espace-chercheur) | Fondation ARC | Cancer research | Projects & fellowships |
-| [Ligue contre le Cancer](https://www.ligue-cancer.net/chercheurs) | Ligue nationale contre le Cancer | Cancer research | Projects & fellowships |
-| [Fondation de France](https://www.fondationdefrance.org/fr/trouver-une-aide) | Fondation de France | Many themes | Umbrella for many sub-foundations |
-| [Fondation pour l'Audition](https://www.fondationpourlaudition.org/) | Fondation Pour l'Audition | Hearing research | Projects & fellowships |
-| [France Parkinson](https://www.franceparkinson.fr/), [France Alzheimer](https://www.francealzheimer.org/) | Disease charities | Disease-specific | Annual calls |
+| [ANR – AAPG (Appel à projets générique)](Grant-ANR-AAPG-Appel-a-projets-generique) | Agence Nationale de la Recherche | Varies by instrument (JCJC, PRC, PRCE) | Main annual French call — pre-proposals usually in autumn, full proposals in spring |
+| [ANR – other instruments](Grant-ANR-other-instruments) | Agence Nationale de la Recherche | Varies | Throughout the year |
+| [ATIP-Avenir](Grant-ATIP-Avenir) | CNRS & Inserm (with Fondation Bettencourt Schueller) | €300k over 3 years (+ CNRS/Inserm support) | Annual call (typically autumn) |
+| [Inserm – calls](Grant-Inserm-calls) | Inserm | Varies | Several calls per year |
+| [INCa](Grant-INCa) | Institut National du Cancer | Varies | Multiple annual calls |
+| [ADEME](Grant-ADEME) | Agence de la transition écologique | Varies | Regular calls |
+| [A*Midex (Aix-Marseille IDEX)](Grant-AMidex-Aix-Marseille-IDEX) | Fondation universitaire A*Midex — Aix-Marseille Université | ~€286k average per project (foundation runs ~€26M/year) | 5–10 calls per year |
+| [Académie des sciences – subventions & prix](Grant-Academie-des-sciences-subventions-prix) | Académie des sciences (Institut de France) | Varies by prize/subvention (research portions up to ~€200k for major Del Duca prizes) | Annual calls for applications |
+
+## 🏛️ French foundations & charities
+
+| Programme | Funder | Amount | Timing |
+| --- | --- | --- | --- |
+| [FRM – Équipes & Amorçage de jeunes équipes](Grant-FRM-Equipes-Amorcage-de-jeunes-equipes) | Fondation pour la Recherche Médicale | Varies (team labels are substantial multi-year) | Annual calls |
+| [Fondation Bettencourt Schueller – Impulscience](Grant-Fondation-Bettencourt-Schueller-Impulscience) | Fondation Bettencourt Schueller | Substantial long-term support (≈€2.3M reported) | Annual call |
+| [Fondation Fyssen – Research Grants](Grant-Fondation-Fyssen-Research-Grants) | Fondation Fyssen | up to €100k | Annual call |
+| [Fondation ARC](Grant-Fondation-ARC) | Fondation ARC pour la recherche sur le cancer | Varies | Annual calls |
+| [Ligue contre le Cancer](Grant-Ligue-contre-le-Cancer) | Ligue nationale contre le cancer | Varies | Annual calls |
+| [Fondation de France](Grant-Fondation-de-France) | Fondation de France | Varies by sub-foundation | Multiple calls year-round |
+| [Fondation Pour l'Audition](Grant-Fondation-Pour-lAudition) | Fondation Pour l'Audition | Varies | Annual calls |
+| [Fondation Maladies Rares](Grant-Fondation-Maladies-Rares) | Fondation Maladies Rares | Varies (e.g. SHS call up to €200k) | 4–6 calls per year |
+| [Fondation pour la Recherche sur le Cerveau (FRC)](Grant-Fondation-pour-la-Recherche-sur-le-Cerveau-FRC) | Fondation pour la Recherche sur le Cerveau — FRC / Neurodon | Varies; Espoir en Tête funds costly shared equipment | Annual call with a rotating theme (2026–2029: 'The Brain in Balance') |
+
+## 🌍 International private foundations
+
+| Programme | Funder | Amount | Timing |
+| --- | --- | --- | --- |
+| [Chan Zuckerberg Initiative (CZI)](Grant-Chan-Zuckerberg-Initiative-CZI) | Chan Zuckerberg Initiative | Varies by RFA | Rolling RFAs |
+| [Wellcome Trust](Grant-Wellcome-Trust) | Wellcome | Varies (Discovery Awards, Early-Career Awards…) | Scheme-dependent, mostly annual/biannual |
+| [Volkswagen Foundation](Grant-Volkswagen-Foundation) | VolkswagenStiftung | Varies by initiative | Initiative-dependent |
+| [Simons Foundation](Grant-Simons-Foundation) | Simons Foundation (USA) | Varies (Targeted/Collaboration grants; up to 5 years) | Rolling letters of intent for several programmes |
+| [NOMIS Foundation](Grant-NOMIS-Foundation) | NOMIS Foundation (Switzerland) | Multi-year support | No open call |
 
 ## 🔎 Databases & aggregators (where new calls appear)
 
@@ -56,7 +65,6 @@ Curated starting points for **project and team funding** open to a lab based in 
 | [scientifyRESEARCH](https://www.scientifyresearch.org/grants/) | Worldwide, all disciplines | Curated, updated daily; free tier + email alerts |
 | [Inserm – appels à projets](https://contrats-recherche.go.inserm.fr/informations-appels-a-projets/) | Agencies, associations & foundations | Well-maintained list incl. charity calls |
 | [CNRS Biologie (INSB) – appels d'offres](https://www.insb.cnrs.fr/fr/appels-offres) | Life-science calls relevant in France | Aggregates foundation & agency calls |
-| [ANR](https://anr.fr/en/), [ERC](https://erc.europa.eu/), [HFSP](https://www.hfsp.org/) | Programme owners | Subscribe to their newsletters for call openings |
 
 ---
-*Sources: ERC, Horizon Europe / EU F&T Portal, HFSP, CZI, Wellcome, ANR, Inserm, INCa, ADEME, FRM, Fondation Bettencourt Schueller, Fondation Fyssen, Eurodoc, fund•it, scientifyRESEARCH. Hand-curated page — edit freely, `update_wiki.py` does not overwrite it.*
+*Hand-curated index — 30 programmes, last reviewed 17 Jul 2026. Edit the dataset in `build_grant_pages.py` and re-run it to update. The weekly `update_wiki.py` job does not touch these pages.*
