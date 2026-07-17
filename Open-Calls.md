@@ -3,7 +3,7 @@
 54 calls currently open, upcoming or announced, sorted by deadline.
 
 | Status | Funder | Call | Opens | Deadline |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 🟢 Open | ANR | [Appel à projets EIG Concert-Japan / Robotique IA pour des applications en environnement réel - 2027](https://www.appelsprojetsrecherche.fr/appel/1-anr-1978) | 27 May 2026 | 22 Jul 2026 10:00 |
 | 🟢 Open | ANR | [AMI ASTRID Extrêmes Climatiques - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1981) | 04 Jun 2026 | 31 Jul 2026 15:00 |
 | 🟢 Open | ANR | [Montage de réseaux scientifiques européens ou internationaux (MRSEI) - Edition 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1961) | 17 Mar 2026 | 01 Sep 2026 13:00 |

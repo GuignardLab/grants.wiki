@@ -7,10 +7,12 @@ Individual postdoctoral fellowships relevant for a lab based in **France** — e
 ## Europe-wide & international (can be held in France)
 
 | Programme | Funder | Mobility rule | Field | Notes |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [MSCA Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) | European Commission | Must move country (European Fellowships: to/within Europe; Global: outgoing + return) | All fields | 1–3 years; one call per year, deadline usually early–mid September |
 | [EMBO Postdoctoral Fellowships](https://www.embo.org/funding-awards/fellowships/postdoctoral-fellowships.html) | EMBO | Must change country | Life sciences | 2 years; rolling applications, evaluated continuously |
 | ➕ [HFSP Postdoctoral Fellowships](https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships) | Human Frontier Science Program | Must change country | Life sciences (incl. cross-disciplinary from physics/CS/maths) | 3 years; annual call, initiation ~spring, deadline ~August |
+| ➕ [Branco Weiss Fellowship – Society in Science](https://brancoweissfellowship.org/) | ETH Zurich | Must move country; independent project anywhere | All fields, interdisciplinary | Up to 5 years; annual call (deadline ~January) |
+| ➕ ["la Caixa" Junior Leader](https://fundacionlacaixa.org/en/junior-leader-research-scholarships) | Fundación "la Caixa" | Incoming (mobility into Spain/Portugal) — for lab members going there | All fields | 3 years; listed here for members moving south |
 | [ERCIM "Alain Bensoussan" Fellowships](https://fellowship.ercim.eu/) | ERCIM | Hosted in an ERCIM member institute (Inria in France) | Computer science, applied maths | 12 months; two calls/year (deadlines 30 April & 30 September) |
 | [L'Oréal-UNESCO For Women in Science](https://www.forwomeninscience.com/) | L'Oréal Foundation & UNESCO | National programmes (see [France – Jeunes Talents](https://www.fondationloreal.com/nos-programmes/pour-les-femmes-et-la-science)) | Life/physical sciences | For women scientists, PhD students & postdocs |
 | [Fulbright Schuman Program](https://www.fulbrightschuman.eu/grants-eu-citizens/) | Fulbright / EU | EU citizens → USA | EU–US affairs oriented | 3–9 months in the USA |
@@ -22,11 +24,13 @@ Individual postdoctoral fellowships relevant for a lab based in **France** — e
 Additions beyond the Eurodoc list (which only listed the [PRESTIGE programme](https://www.campusfrance.org/en/PRESTIGE-programme-postdoc) — **ended in 2019** — and Campus France resources).
 
 | Programme | Funder | Who | Field | Notes |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [FRM – Postdoctorat en France](https://www.frm.org/chercheurs) | Fondation pour la Recherche Médicale | Incoming or France-based postdocs | Biomedical | Several calls/year, incl. return-to-France and incoming tracks |
 | [Fondation ARC postdoc fellowships](https://www.fondation-arc.org/espace-chercheur) | Fondation ARC | Postdocs in French labs | Cancer research | Annual calls |
 | [Ligue contre le Cancer](https://www.ligue-cancer.net/chercheurs) | Ligue nationale contre le Cancer | Postdocs in French labs | Cancer research | Annual calls |
-| [ATIP-Avenir](https://www.inserm.fr/nous-connaitre/programme-atip-avenir/) | CNRS / Inserm | Senior postdocs starting a team in France | Life sciences | Team-leader package rather than a fellowship stricto sensu |
+| [Pasteur-Roux-Cantarini Fellowships](https://research.pasteur.fr/en/) | Institut Pasteur | Incoming postdocs to Institut Pasteur (Paris) | Life sciences | 2 years; two sessions/year |
+| [ATIP-Avenir](https://www.fondationbs.org/en/what-we-do/life-sciences/atip-avenir-program) | CNRS / Inserm (+ Bettencourt Schueller) | Senior postdocs starting a team in France | Life sciences | €300k / 3 y; team-leader package rather than a fellowship stricto sensu |
+| [Fondation Fyssen Research Grant](https://www.fondationfyssen.fr/en/our-actions/research-grants/) | Fondation Fyssen | 3–10 y post-PhD, autonomous team in France | Behaviour/cognition, neuro, ethology, anthropology | up to €100k / 1 y |
 | [Campus France funding directory](https://www.campusfrance.org/en/search-directory-scholarships-programs) | Campus France | Incoming researchers | All fields | Searchable database of scholarships for coming to France |
 
 ## Going abroad (by host country)
@@ -34,7 +38,7 @@ Additions beyond the Eurodoc list (which only listed the [PRESTIGE programme](ht
 From the Eurodoc list; the programme is tied to the **host country**.
 
 | Host country | Programme | Funder | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Germany | [Humboldt Research Fellowship](https://www.humboldt-foundation.de/en/) | Alexander von Humboldt Foundation | 6–24 months; rolling applications, very flexible |
 | Germany | [DAAD funding database](https://www.daad.de/en/) | DAAD | Many short & long research stays |
 | Germany | [Max Planck Society](https://www.mpg.de/en) | MPG | Postdoc positions & fellowships in MPIs |
@@ -53,8 +57,10 @@ From the Eurodoc list; the programme is tied to the **host country**.
 ## Databases & portals
 
 | Portal | Coverage |
-|---|---|
+| --- | --- |
 | [EURAXESS funding search](https://euraxess.ec.europa.eu/funding/search) | Europe-wide fellowship & job database — best first stop |
+| [scientifyRESEARCH](https://www.scientifyresearch.org/postdoc-grants/) | Worldwide postdoc funding, all disciplines — curated, updated daily, free tier + alerts |
+| [fund•it (fundit.fr)](https://fundit.fr/en/calls) | Funding & mobility (esp. SSH) — every call open to French-affiliated scholars |
 | [Grants.at](https://grants.at/en/) | Austria — comprehensive national database |
 | [MyStipendium](https://www.mystipendium.de/), [Stipendienlotse](https://www.stipendienlotse.de/datenbank.php), [ELFI](https://www.elfi.info/) | Germany — scholarship/funding databases |
 | [Research Italy](https://www.researchitaly.it/en/calls/) | Italy — national calls portal |

@@ -7,7 +7,7 @@ Doctoral fellowships relevant for a lab based in **France** — funding to **do 
 ## Doing a PhD in France
 
 | Programme | Funder | Who | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [Eiffel Excellence Scholarship](https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence) | Campus France / French MFA | Incoming international students (PhD track) | Applications via the French host institution, annual call (~December–January) |
 | ➕ Doctoral contracts (contrats doctoraux) | Écoles doctorales / universities | Any student accepted by an école doctorale | The standard 3-year French PhD funding; competition per doctoral school, usually spring–early summer |
 | ➕ [CIFRE](https://www.anrt.asso.fr/fr/cifre-7843) | ANRT | PhD in partnership with a company | 3 years, rolling applications year-round |
@@ -15,11 +15,14 @@ Doctoral fellowships relevant for a lab based in **France** — funding to **do 
 | ➕ [Fondation ARC](https://www.fondation-arc.org/espace-chercheur) / [Ligue contre le Cancer](https://www.ligue-cancer.net/chercheurs) | ARC / Ligue | PhD students in French labs | 4th-year funding; cancer research |
 | ➕ [Campus France funding directory](https://www.campusfrance.org/en/search-directory-scholarships-programs) | Campus France | Incoming students | Searchable database (co-tutelle, embassy scholarships…) |
 
-## Europe-wide programmes
+## Europe-wide & international programmes
 
 | Programme | Funder | How it works | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks) | European Commission | Apply to advertised PhD positions in funded networks | Positions listed on [EURAXESS jobs](https://euraxess.ec.europa.eu/jobs/search); must move country |
+| ➕ [Boehringer Ingelheim Fonds PhD Fellowships](https://bifonds.de/fellowships-grants/phd-fellowships.html) | Boehringer Ingelheim Fonds | Direct application by the student | 2–3.5 y; basic biomedical research; 3 selection rounds/year |
+| ➕ [EMBO / EMBL predoctoral routes](https://www.embl.org/about/careers/phd/) | EMBL | Apply to the EMBL International PhD Programme | For a PhD at an EMBL site; life sciences |
+| ➕ [HFSP-affiliated & other intl. schemes](https://www.hfsp.org/) | Various | — | HFSP funds postdocs/teams, not PhDs, but partner labs often advertise positions |
 | [Erasmus+](https://erasmus-plus.ec.europa.eu/) | European Commission | Mobility during the PhD (traineeships, exchanges) | Via your university's international office |
 | [CEEPUS](https://www.ceepus.info/) | Central European Exchange Program | Mobility within Central/Eastern Europe | Short stays, network-based |
 | [Nordplus](https://www.nordplusonline.org/) | Nordic Council of Ministers | Mobility within Nordic/Baltic countries | Mostly via institutional networks |
@@ -28,7 +31,7 @@ Doctoral fellowships relevant for a lab based in **France** — funding to **do 
 ## Doctoral stays & PhDs abroad (by host country)
 
 | Host country | Programme | Funder | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Germany | [DAAD](https://www.daad.de/en/) | DAAD | Full PhD scholarships and short research stays |
 | Germany | [Heinrich Böll Foundation](https://www.boell.de/en/scholarships), [DBU](https://www.dbu.de/stipendien_international), [COPERNICUS](https://www.copernicus-stipendium.de/) | Foundations | Doctoral scholarships, some field-specific (DBU: environment) |
 | Switzerland | [Swiss Government Excellence Scholarships](https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html) | Swiss Confederation | PhD & research scholarships; annual, apply via embassy |

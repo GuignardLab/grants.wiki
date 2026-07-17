@@ -3,7 +3,7 @@
 All 136 calls in the database, sorted by deadline.
 
 | Status | Funder | Call | Opens | Deadline |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 🔴 Closed | INCa | [OSIRIS](https://www.appelsprojetsrecherche.fr/appel/5-202) | 13 May 2025 | 04 Sep 2025 16:00 |
 | 🔴 Closed | INCa | [PairPROSTATE](https://www.appelsprojetsrecherche.fr/appel/5-199) | 06 May 2025 | 05 Sep 2025 12:00 |
 | 🔴 Closed | INCa | [ChaireALCOOL](https://www.appelsprojetsrecherche.fr/appel/5-201) | 07 May 2025 | 09 Sep 2025 16:00 |

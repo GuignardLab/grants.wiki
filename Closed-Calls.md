@@ -3,7 +3,7 @@
 82 closed calls, most recently closed first. Useful to spot recurring annual calls.
 
 | Status | Funder | Call | Opens | Deadline |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 🔴 Closed | ANR | [France 2030 : PEPR ICCARE – « Industries culturelles et créatives » - Appel à projets - 2025](https://www.appelsprojetsrecherche.fr/appel/1-anr-1922) | 16 Dec 2025 | 16 Jul 2026 11:00 |
 | 🔴 Closed | ANR | [Appel à candidatures Labels « Centre d’excellence » Évaluation des politiques publiques](https://www.appelsprojetsrecherche.fr/appel/1-anr-1976) | 19 May 2026 | 06 Jul 2026 13:00 |
 | 🔴 Closed | ANR | [France 2030 - PEPR Maths-Vives – "Mathématiques en interaction, pour le Vivant, l’Environnement et la Société…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1927) | 23 Dec 2025 | 30 Jun 2026 11:00 |

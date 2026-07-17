@@ -100,7 +100,7 @@ def table(grants, with_status=True, with_partner=True):
     header += ["Call", "Opens", "Deadline"]
     lines = [
         "| " + " | ".join(header) + " |",
-        "|" + "---|" * len(header),
+        "| " + " | ".join(["---"] * len(header)) + " |",
     ]
     for g in grants:
         cells = []
@@ -141,44 +141,46 @@ def main():
         f"Regenerate with `python3 update_wiki.py`.*"
     )
 
-    # --- Home ---
+    # --- Home (landing page: only links to the 3 categories) ---
     home = [
         "# Grants wiki",
         "",
-        "Quick tabular view of research funding opportunities, in three "
-        "categories:",
+        "Funding opportunities for a research lab based in **France**, in three "
+        "categories. Pick one:",
         "",
-        "| Category | Pages | Source |",
-        "|---|---|---|",
-        f"| 📋 **Grants** ({len(grants)} calls, "
-        f"{len(by_status['open'])} open) | [Open & upcoming](Open-Calls) · "
-        "[All grants](All-Grants) · [By funder](Grants-by-Funder) · "
-        "[Closed](Closed-Calls) | auto-generated from "
-        "[appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) |",
-        "| 🧑‍🔬 **Postdoc fellowships** | [Postdoc-Fellowships]"
-        "(Postdoc-Fellowships) | curated from [Eurodoc]"
-        "(https://eurodoc.net/mobility-wg/individual-fellowships-in-europe-"
-        "and-abroad) + French additions |",
-        "| 🎓 **PhD fellowships** | [PhD-Fellowships](PhD-Fellowships) | "
-        "curated from [Eurodoc]"
-        "(https://eurodoc.net/mobility-wg/individual-fellowships-in-europe-"
-        "and-abroad) + French additions |",
+        "## 📋 [Grants](Grant-Programmes)",
         "",
-        f"**Grants:** {len(grants)} calls from {len(counts)} funders — "
-        f"{len(by_status['open'])} open, {len(by_status['upcoming'])} upcoming, "
-        f"{len(by_status['announced'])} announced (no dates yet), "
-        f"{len(by_status['closed'])} closed.",
+        "Project & team funding (agencies, foundations, EU).",
         "",
-        "## Open calls (sorted by deadline)",
+        "- [Major grant programmes & databases](Grant-Programmes) — curated "
+        "starting points (ERC, ANR, Horizon Europe, HFSP, foundations, "
+        "aggregators)",
+        f"- [Open & upcoming calls](Open-Calls) — {len(active)} live calls, "
+        "auto-updated",
+        f"- [All grants](All-Grants) — full list of {len(grants)} calls",
+        "- [Grants by funder](Grants-by-Funder) — grouped by the "
+        f"{len(counts)} funders",
+        "- [Closed calls](Closed-Calls) — past calls, to anticipate recurring "
+        "ones",
         "",
-        table(by_status["open"]) if by_status["open"] else "*None at the moment.*",
+        "## 🧑‍🔬 [Postdoc fellowships](Postdoc-Fellowships)",
         "",
-        "## Upcoming & announced calls",
+        "Individual fellowships to host a postdoc in France or to go abroad.",
         "",
-        table(by_status["upcoming"] + by_status["announced"])
-        if (by_status["upcoming"] or by_status["announced"])
-        else "*None at the moment.*",
-        footer,
+        "- [Postdoc fellowships](Postdoc-Fellowships)",
+        "",
+        "## 🎓 [PhD fellowships](PhD-Fellowships)",
+        "",
+        "Doctoral funding to do a PhD in France or a doctoral stay abroad.",
+        "",
+        "- [PhD fellowships](PhD-Fellowships)",
+        "",
+        "---",
+        f"*The **Grants** call lists are auto-generated from "
+        f"[appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) "
+        f"({len(grants)} calls, {len(active)} active — refreshed {stamp}). "
+        f"The programme, postdoc and PhD pages are hand-curated. "
+        f"Regenerate the call lists with `python3 update_wiki.py`.*",
     ]
     write("Home.md", "\n".join(home))
 
@@ -239,7 +241,7 @@ def main():
         "# Grants by funder",
         "",
         "| Funder | Calls | Open/Upcoming |",
-        "|---|---|---|",
+        "| --- | --- | --- |",
     ]
     ordered = sorted(by_partner.items(), key=lambda kv: (-len(kv[1]), kv[0]))
     for partner, lst in ordered:
@@ -262,6 +264,7 @@ def main():
                 "**[Home](Home)**",
                 "",
                 "**📋 Grants**",
+                "- [Programmes & databases](Grant-Programmes)",
                 "- [Open & upcoming calls](Open-Calls)",
                 "- [All grants](All-Grants)",
                 "- [Grants by funder](Grants-by-Funder)",
