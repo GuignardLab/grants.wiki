@@ -1,0 +1,54 @@
+# Weekly auto-refresh of the grants wiki.
+#
+# ⚠️ This file must live in the CODE repo, not the wiki:
+#     GuignardLab/grants  ->  .github/workflows/update-wiki.yml
+# (GitHub wikis cannot run their own Actions, so the workflow lives in the
+#  parent repo, clones the wiki, regenerates it, and pushes back.)
+#
+# It reuses the wiki's own update_wiki.py, so there is nothing to duplicate.
+
+name: Update grants wiki
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # every Monday at 06:00 UTC
+  workflow_dispatch: {} # allows a manual run from the Actions tab
+
+permissions:
+  contents: write # lets GITHUB_TOKEN push to the repo's wiki
+
+concurrency:
+  group: update-wiki
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone the wiki
+        run: |
+          git clone \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.wiki.git" \
+            wiki
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Regenerate the call lists from appelsprojetsrecherche.fr
+        working-directory: wiki
+        run: python3 update_wiki.py
+
+      - name: Commit & push if anything changed
+        working-directory: wiki
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet; then
+            echo "No changes this week."
+          else
+            git add -A
+            git commit -m "Weekly wiki refresh from appelsprojetsrecherche.fr"
+            git push
+          fi
