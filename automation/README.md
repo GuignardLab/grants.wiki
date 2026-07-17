@@ -10,6 +10,10 @@ The wiki has two generators:
   index and one `Grant-*.md` page per grant programme from the hand-maintained
   dataset inside that script. Run it **manually** whenever you edit a grant's
   info (amounts/timing change roughly yearly, so no schedule is needed).
+  Each grant page ends with a **"💬 Comments & lab notes"** section that anyone
+  can edit directly in the wiki: everything below the `LAB-COMMENTS:START`
+  marker is **preserved** the next time the page is regenerated, so hand-written
+  comments are never overwritten by the generator.
 
 Neither generator touches the other's pages. To automate the weekly `update_wiki.py`
 run, pick **one** of the two options below.
