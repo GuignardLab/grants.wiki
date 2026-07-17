@@ -4,7 +4,7 @@
 |---|---|---|
 | [ANR](#anr) | 62 | 16 |
 | [INCa](#inca) | 17 | 1 |
-| [ADEME](#ademe) | 11 | 0 |
+| [ADEME](#ademe) | 12 | 1 |
 | [ANRS-MIE](#anrs-mie) | 6 | 3 |
 | [INSTITUT ROBERT BADINTER](#institut-robert-badinter) | 5 | 5 |
 | [Inserm](#inserm) | 5 | 0 |
@@ -119,6 +119,7 @@
 
 | Status | Call | Opens | Deadline |
 |---|---|---|---|
+| 🟢 Open | [AQACIA 2026 – Particules, ozone, produits phytopharmaceutiques et pollutions sectorielles](https://www.appelsprojetsrecherche.fr/appel/3-dsp000990) | 17 Jul 2026 | 19 Nov 2026 12:00 |
 | 🔴 Closed | [APR GRAINE - Production, valorisation des biomasses et préservation des écosystèmes](https://www.appelsprojetsrecherche.fr/appel/3-dsp000830) | 13 Jun 2025 | 26 Sep 2025 15:00 |
 | 🔴 Closed | [Appel à projets de recherche  - Vers des bâtiments responsables - 2026](https://www.appelsprojetsrecherche.fr/appel/3-dsp000827) | 01 Aug 2025 | 04 Dec 2025 12:00 |
 | 🔴 Closed | [Évaluation des impacts environnementaux, sanitaires et socio-économiques des polluants et des activités anthr…](https://www.appelsprojetsrecherche.fr/appel/3-dsp000839) | 05 Sep 2025 | 04 Dec 2025 12:00 |
@@ -278,4 +279,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 16 Jul 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 17 Jul 2026. Regenerate with `python3 update_wiki.py`.*

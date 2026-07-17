@@ -1,10 +1,14 @@
 # Grants wiki
 
-Quick tabular view of the research funding calls listed on [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) (ANR, INCa, ADEME, Inserm, …).
+Quick tabular view of research funding opportunities, in three categories:
 
-**135 calls** from **23 funders** — 18 open, 3 upcoming, 32 announced (no dates yet), 82 closed.
+| Category | Pages | Source |
+|---|---|---|
+| 📋 **Grants** (136 calls, 19 open) | [Open & upcoming](Open-Calls) · [All grants](All-Grants) · [By funder](Grants-by-Funder) · [Closed](Closed-Calls) | auto-generated from [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) |
+| 🧑‍🔬 **Postdoc fellowships** | [Postdoc-Fellowships](Postdoc-Fellowships) | curated from [Eurodoc](https://eurodoc.net/mobility-wg/individual-fellowships-in-europe-and-abroad) + French additions |
+| 🎓 **PhD fellowships** | [PhD-Fellowships](PhD-Fellowships) | curated from [Eurodoc](https://eurodoc.net/mobility-wg/individual-fellowships-in-europe-and-abroad) + French additions |
 
-- [Open & upcoming calls](Open-Calls) · [All grants](All-Grants) · [By funder](Grants-by-Funder) · [Closed calls](Closed-Calls)
+**Grants:** 136 calls from 23 funders — 19 open, 3 upcoming, 32 announced (no dates yet), 82 closed.
 
 ## Open calls (sorted by deadline)
 
@@ -23,6 +27,7 @@ Quick tabular view of the research funding calls listed on [appelsprojetsrecherc
 | 🟢 Open | ANR | [LabCom 2026 - Laboratoires communs organismes de recherche publics – PME, ETI et Start up](https://www.appelsprojetsrecherche.fr/appel/1-anr-1928) | 23 Dec 2025 | 22 Sep 2026 17:00 |
 | 🟢 Open | ANR | [Appel à projets de l’initiative PRIMA 2026 - Partenariat pour la recherche et l'innovation dans la région méd…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1974) | 12 May 2026 | 29 Sep 2026 13:00 |
 | 🟢 Open | ANR | [France 2030 - PEPR PROPSY – "Psychiatrie de précision" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1985) | 24 Jun 2026 | 15 Oct 2026 11:00 |
+| 🟢 Open | ADEME | [AQACIA 2026 – Particules, ozone, produits phytopharmaceutiques et pollutions sectorielles](https://www.appelsprojetsrecherche.fr/appel/3-dsp000990) | 17 Jul 2026 | 19 Nov 2026 12:00 |
 | 🟢 Open | ANR | [Percée JCJC 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1960) | 17 Mar 2026 | 31 Dec 2026 23:59 |
 | 🟢 Open | ANR | [Soutien aux Réseaux Scientifiques Européens ou Internationaux - SRSEI 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1964) | 17 Mar 2026 | 31 Dec 2026 23:59 |
 | 🟢 Open | ANR | [Jeton au Montage de Réseaux Scientifiques Européens ou Internationaux (J-MRSEI)](https://www.appelsprojetsrecherche.fr/appel/1-anr-1957) | 18 Mar 2026 | 31 Dec 2026 23:59 |
@@ -71,4 +76,4 @@ Quick tabular view of the research funding calls listed on [appelsprojetsrecherc
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 16 Jul 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 17 Jul 2026. Regenerate with `python3 update_wiki.py`.*

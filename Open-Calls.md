@@ -1,6 +1,6 @@
 # Open & upcoming calls
 
-53 calls currently open, upcoming or announced, sorted by deadline.
+54 calls currently open, upcoming or announced, sorted by deadline.
 
 | Status | Funder | Call | Opens | Deadline |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@
 | 🟢 Open | ANR | [France 2030 - PEPR PROPSY – "Psychiatrie de précision" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1985) | 24 Jun 2026 | 15 Oct 2026 11:00 |
 | 🟠 Upcoming | ANR | [Pré-annonce : Appel à projets Transnational Conjoint Water4All 2026 "Gestion durable des ressources en eau"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1986) | 08 Sep 2026 | 10 Nov 2026 14:00 |
 | 🟠 Upcoming | ANR | [Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (Bi…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1983) | 09 Sep 2026 | 16 Nov 2026 13:00 |
+| 🟢 Open | ADEME | [AQACIA 2026 – Particules, ozone, produits phytopharmaceutiques et pollutions sectorielles](https://www.appelsprojetsrecherche.fr/appel/3-dsp000990) | 17 Jul 2026 | 19 Nov 2026 12:00 |
 | 🟠 Upcoming | ANR | [Pré-annonce : FOREST Pathways, édition 2027 "Développer les connaissances et les solutions pour des forêts ré…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1988) | 15 Sep 2026 | 02 Dec 2026 13:00 |
 | 🟢 Open | ANR | [Percée JCJC 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1960) | 17 Mar 2026 | 31 Dec 2026 23:59 |
 | 🟢 Open | ANR | [Soutien aux Réseaux Scientifiques Européens ou Internationaux - SRSEI 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1964) | 17 Mar 2026 | 31 Dec 2026 23:59 |
@@ -60,4 +61,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 16 Jul 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 17 Jul 2026. Regenerate with `python3 update_wiki.py`.*

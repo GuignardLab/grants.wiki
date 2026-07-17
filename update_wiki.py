@@ -7,6 +7,8 @@ Usage:
 Without an argument, the current database is downloaded from the portal's
 CSV export endpoint. The script rewrites Home.md, All-Grants.md,
 Open-Calls.md, Closed-Calls.md, Grants-by-Funder.md and _Sidebar.md.
+The hand-curated fellowship pages (Postdoc-Fellowships.md,
+PhD-Fellowships.md) are never touched.
 """
 
 import csv
@@ -143,17 +145,29 @@ def main():
     home = [
         "# Grants wiki",
         "",
-        "Quick tabular view of the research funding calls listed on "
-        "[appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) "
-        "(ANR, INCa, ADEME, Inserm, …).",
+        "Quick tabular view of research funding opportunities, in three "
+        "categories:",
         "",
-        f"**{len(grants)} calls** from **{len(counts)} funders** — "
+        "| Category | Pages | Source |",
+        "|---|---|---|",
+        f"| 📋 **Grants** ({len(grants)} calls, "
+        f"{len(by_status['open'])} open) | [Open & upcoming](Open-Calls) · "
+        "[All grants](All-Grants) · [By funder](Grants-by-Funder) · "
+        "[Closed](Closed-Calls) | auto-generated from "
+        "[appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) |",
+        "| 🧑‍🔬 **Postdoc fellowships** | [Postdoc-Fellowships]"
+        "(Postdoc-Fellowships) | curated from [Eurodoc]"
+        "(https://eurodoc.net/mobility-wg/individual-fellowships-in-europe-"
+        "and-abroad) + French additions |",
+        "| 🎓 **PhD fellowships** | [PhD-Fellowships](PhD-Fellowships) | "
+        "curated from [Eurodoc]"
+        "(https://eurodoc.net/mobility-wg/individual-fellowships-in-europe-"
+        "and-abroad) + French additions |",
+        "",
+        f"**Grants:** {len(grants)} calls from {len(counts)} funders — "
         f"{len(by_status['open'])} open, {len(by_status['upcoming'])} upcoming, "
         f"{len(by_status['announced'])} announced (no dates yet), "
         f"{len(by_status['closed'])} closed.",
-        "",
-        "- [Open & upcoming calls](Open-Calls) · [All grants](All-Grants) · "
-        "[By funder](Grants-by-Funder) · [Closed calls](Closed-Calls)",
         "",
         "## Open calls (sorted by deadline)",
         "",
@@ -247,10 +261,15 @@ def main():
             [
                 "**[Home](Home)**",
                 "",
+                "**📋 Grants**",
                 "- [Open & upcoming calls](Open-Calls)",
                 "- [All grants](All-Grants)",
                 "- [Grants by funder](Grants-by-Funder)",
                 "- [Closed calls](Closed-Calls)",
+                "",
+                "**🎓 Fellowships**",
+                "- [Postdoc fellowships](Postdoc-Fellowships)",
+                "- [PhD fellowships](PhD-Fellowships)",
                 "",
                 f"*Updated {stamp}*",
             ]
