@@ -2,7 +2,7 @@
 
 | Funder | Calls | Open/Upcoming |
 | --- | --- | --- |
-| [ANR](#anr) | 63 | 17 |
+| [ANR](#anr) | 62 | 17 |
 | [INCa](#inca) | 17 | 1 |
 | [ADEME](#ademe) | 12 | 1 |
 | [ANRS-MIE](#anrs-mie) | 6 | 3 |
@@ -13,9 +13,9 @@
 | [Fondation de France](#fondation-de-france) | 3 | 3 |
 | [Groupe interrégional de recherche clinique et innovation (GIRCI) Île-de-France](#groupe-interrégional-de-recherche-clinique-et-innovation-girci-île-de-france) | 3 | 3 |
 | [Maison des Sciences de l’Homme Paris Nord](#maison-des-sciences-de-lhomme-paris-nord) | 3 | 3 |
+| [Anses](#anses) | 2 | 2 |
 | [Health Data Hub](#health-data-hub) | 2 | 2 |
 | [AESN - Agence de l'Eau Seine-Normandie](#aesn---agence-de-leau-seine-normandie) | 1 | 1 |
-| [Anses](#anses) | 1 | 1 |
 | [EPI-PHARE épidémiologie des produits de santé (GIS ANSMCNAM)](#epi-phare-épidémiologie-des-produits-de-santé-gis-ansmcnam) | 1 | 1 |
 | [Ecophyto 2030 – Axe Recherche, Innovation, Formation](#ecophyto-2030--axe-recherche-innovation-formation) | 1 | 1 |
 | [FC3R](#fc3r) | 1 | 1 |
@@ -54,7 +54,6 @@
 | 🔴 Closed | [Appel à projets PEPR « O2R : Robotique Organique »](https://www.appelsprojetsrecherche.fr/appel/1-anr-1885) | 30 Sep 2025 | 04 Dec 2025 11:00 |
 | 🔴 Closed | [France 2030 - PEPR ATLASea - "Etude des espèces marines invasives grâce aux génomes de référence"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1907) | 06 Nov 2025 | 06 Jan 2026 11:00 |
 | 🔴 Closed | [EP PerMed - Appel à projets en Recherche, Innovation et Technologie (RITC) 2026 - Test et Démonstration de l’…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1880) | 02 Oct 2025 | 12 Jan 2026 14:00 |
-| 🔴 Closed | [T-ERC CoG 2026 : Tremplin – ERC Consolidator Grant](https://www.appelsprojetsrecherche.fr/appel/1-anr-1925) | 19 Dec 2025 | 19 Jan 2026 13:00 |
 | 🔴 Closed | [ERA4Health 2026 - Comprendre et prévenir le surpoids et l'obésité (PREVENT-OO) - Mécanismes de leur apparitio…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1890) | 13 Nov 2025 | 21 Jan 2026 12:00 |
 | 🔴 Closed | [Appel à projets transnationaux "Stratégies pour de nouveaux traitements antimicrobiens et pour une meilleure…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1888) | 18 Nov 2025 | 02 Feb 2026 13:00 |
 | 🔴 Closed | [THCS 2026 – Transformation des systèmes de santé – Réduire les inégalités d’accès et d’utilisation des servic…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1905) | 21 Nov 2025 | 02 Feb 2026 14:00 |
@@ -205,6 +204,13 @@
 | 🔵 Announced | [Appel à projets 2027 commun Plaine Commune et MSH Paris Nord](https://www.appelsprojetsrecherche.fr/appel/9-msh-13043585-09) | — | — |
 | 🔵 Announced | [Politique (s) publique (s), territoires et mutations sociales](https://www.appelsprojetsrecherche.fr/appel/9-mshpn-13043585-10) | — | — |
 
+## Anses
+
+| Status | Call | Opens | Deadline |
+| --- | --- | --- | --- |
+| 🔵 Announced | [Appel à projet de recherche "radiofréquences et santé"](https://www.appelsprojetsrecherche.fr/appel/30-anses-32545902-04) | — | — |
+| 🔵 Announced | [Appel à projets de recherche "environnement-santé-travail"](https://www.appelsprojetsrecherche.fr/appel/30-anses-32545902-03) | — | — |
+
 ## Health Data Hub
 
 | Status | Call | Opens | Deadline |
@@ -217,12 +223,6 @@
 | Status | Call | Opens | Deadline |
 | --- | --- | --- | --- |
 | 🔵 Announced | [Restauration écologique pilote en mer et éolien en Manche](https://www.appelsprojetsrecherche.fr/appel/40-aesn-22290422-02) | — | — |
-
-## Anses
-
-| Status | Call | Opens | Deadline |
-| --- | --- | --- | --- |
-| 🔵 Announced | [Appel à projets de recherche "environnement-santé-travail"](https://www.appelsprojetsrecherche.fr/appel/30-anses-32545902-03) | — | — |
 
 ## EPI-PHARE épidémiologie des produits de santé (GIS ANSMCNAM)
 
@@ -280,4 +280,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 17 Jul 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 20 Jul 2026. Regenerate with `python3 update_wiki.py`.*

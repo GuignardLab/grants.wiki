@@ -1,6 +1,6 @@
 # Closed calls
 
-82 closed calls, most recently closed first. Useful to spot recurring annual calls.
+81 closed calls, most recently closed first. Useful to spot recurring annual calls.
 
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
@@ -61,7 +61,6 @@
 | 🔴 Closed | ANR | [THCS 2026 – Transformation des systèmes de santé – Réduire les inégalités d’accès et d’utilisation des servic…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1905) | 21 Nov 2025 | 02 Feb 2026 14:00 |
 | 🔴 Closed | ANR | [Appel à projets transnationaux "Stratégies pour de nouveaux traitements antimicrobiens et pour une meilleure…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1888) | 18 Nov 2025 | 02 Feb 2026 13:00 |
 | 🔴 Closed | ANR | [ERA4Health 2026 - Comprendre et prévenir le surpoids et l'obésité (PREVENT-OO) - Mécanismes de leur apparitio…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1890) | 13 Nov 2025 | 21 Jan 2026 12:00 |
-| 🔴 Closed | ANR | [T-ERC CoG 2026 : Tremplin – ERC Consolidator Grant](https://www.appelsprojetsrecherche.fr/appel/1-anr-1925) | 19 Dec 2025 | 19 Jan 2026 13:00 |
 | 🔴 Closed | ANR | [EP PerMed - Appel à projets en Recherche, Innovation et Technologie (RITC) 2026 - Test et Démonstration de l’…](https://www.appelsprojetsrecherche.fr/appel/1-anr-1880) | 02 Oct 2025 | 12 Jan 2026 14:00 |
 | 🔴 Closed | Inserm | [Approches interdisciplinaires des processus oncogéniques et perspectives thérapeutiques : Apports des mathéma…](https://www.appelsprojetsrecherche.fr/appel/6-mic2026) | 18 Nov 2025 | 08 Jan 2026 23:59 |
 | 🔴 Closed | ANR | [France 2030 - PEPR ATLASea - "Etude des espèces marines invasives grâce aux génomes de référence"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1907) | 06 Nov 2025 | 06 Jan 2026 11:00 |
@@ -89,4 +88,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 17 Jul 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 20 Jul 2026. Regenerate with `python3 update_wiki.py`.*
