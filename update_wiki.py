@@ -7,22 +7,67 @@ Usage:
 Without an argument, the current database is downloaded from the portal's
 CSV export endpoint. The script rewrites Home.md, All-Grants.md,
 Open-Calls.md, Closed-Calls.md, Grants-by-Funder.md and _Sidebar.md.
-The hand-curated fellowship pages (Postdoc-Fellowships.md,
-PhD-Fellowships.md) are never touched.
+The hand-curated pages (Postdoc-Fellowships.md, PhD-Fellowships.md,
+Applications-Tracker.md, and the Grant-*.md pages from
+build_grant_pages.py) are never touched.
 """
 
 import csv
 import io
 import re
 import sys
+import unicodedata
 import urllib.request
 from collections import Counter, defaultdict
 from datetime import datetime
 from pathlib import Path
 
+from build_grant_pages import GRANTS, page_name
+
 EXPORT_URL = "https://www.appelsprojetsrecherche.fr/export-csv"
 WIKI_DIR = Path(__file__).resolve().parent
 NOW = datetime.now()
+
+# Maps a CSV "Partenaire" (short funder name) to the "funder" string used in
+# build_grant_pages.py's GRANTS dataset, so open calls can link back to the
+# matching curated Grant-*.md page (only funders with an on_portal grant page
+# are worth matching; everything else is left unlinked).
+PARTNER_ALIASES = {
+    "ANR": "Agence Nationale de la Recherche",
+    "INCa": "Institut National du Cancer",
+    "ADEME": "Agence de la transition écologique",
+    "Inserm": "Inserm",
+    "Fondation Pour l'Audition": "Fondation Pour l'Audition",
+    "Fondation de France": "Fondation de France",
+    "Fondation ARC": "Fondation ARC pour la recherche sur le cancer",
+    "Ligue contre le Cancer": "Ligue nationale contre le cancer",
+    "Ligue Nationale Contre le Cancer": "Ligue nationale contre le cancer",
+    "FRM": "Fondation pour la Recherche Médicale",
+}
+
+
+def _normalize(s):
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+
+
+def curated_link_for(g):
+    """Return the Grant-*.md page slug matching this call's funder, if any."""
+    funder_name = PARTNER_ALIASES.get(g.partner)
+    if not funder_name:
+        return None
+    candidates = [cg for cg in GRANTS if cg.get("on_portal") and cg["funder"] == funder_name]
+    if not candidates:
+        return None
+    if len(candidates) == 1:
+        return page_name(candidates[0])
+    # Ambiguous (e.g. several ANR programme pages) — disambiguate on keywords,
+    # falling back to whichever candidate looks like the generic catch-all.
+    text = _normalize(g.title + " " + g.description)
+    for cg in candidates:
+        if "aapg" in _normalize(cg["name"]) and ("aapg" in text or "generique" in text):
+            return page_name(cg)
+    fallback = next((cg for cg in candidates if "other" in cg["name"].lower()), candidates[0])
+    return page_name(fallback)
 
 
 def load_rows(csv_path=None):
@@ -78,6 +123,15 @@ def md_escape(text):
     return text.replace("|", "\\|").replace("\n", " ")
 
 
+def html_attr_escape(text):
+    return (
+        text.replace("&", "&amp;")
+        .replace('"', "&quot;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+    )
+
+
 def fmt(dt, with_time=False):
     if dt is None:
         return "—"
@@ -87,8 +141,16 @@ def fmt(dt, with_time=False):
 def title_cell(g, max_len=110):
     title = md_escape(g.title)
     if len(title) > max_len:
-        title = title[: max_len - 1].rstrip() + "…"
-    return f"[{title}]({g.link})"
+        short = title[: max_len - 1].rstrip() + "…"
+        # Plain markdown links can't carry a tooltip, so truncated titles use
+        # an HTML anchor with the full title as its `title` attribute instead.
+        cell = f'<a href="{g.link}" title="{html_attr_escape(g.title)}">{short}</a>'
+    else:
+        cell = f"[{title}]({g.link})"
+    curated = curated_link_for(g)
+    if curated:
+        cell += f" ([programme info]({curated}))"
+    return cell
 
 
 def table(grants, with_status=True, with_partner=True):
@@ -122,6 +184,16 @@ def write(name, content):
     print(f"wrote {name}")
 
 
+LINK_RE = re.compile(
+    r'\((https://www\.appelsprojetsrecherche\.fr/appel/[^)]+)\)'
+    r'|href="(https://www\.appelsprojetsrecherche\.fr/appel/[^"]+)"'
+)
+
+
+def extract_links(text):
+    return {a or b for a, b in LINK_RE.findall(text)}
+
+
 def main():
     grants = [Grant(r) for r in load_rows(sys.argv[1] if len(sys.argv) > 1 else None)]
     by_status = defaultdict(list)
@@ -130,10 +202,25 @@ def main():
     for lst in by_status.values():
         lst.sort(key=sort_key)
 
+    # Snapshot the links already known before this run, to spot new calls.
+    all_grants_path = WIKI_DIR / "All-Grants.md"
+    previous_links = (
+        extract_links(all_grants_path.read_text(encoding="utf-8"))
+        if all_grants_path.exists()
+        else None
+    )
+
     stamp = NOW.strftime("%d %b %Y")
     counts = Counter(g.partner for g in grants)
     active = by_status["open"] + by_status["upcoming"] + by_status["announced"]
     active.sort(key=sort_key)
+    dated = sorted(by_status["open"] + by_status["upcoming"], key=sort_key)
+    announced = sorted(by_status["announced"], key=lambda g: (g.partner, g.title))
+    new_calls = (
+        sorted((g for g in active if g.link not in previous_links), key=sort_key)
+        if previous_links is not None
+        else []
+    )
 
     footer = (
         f"\n\n---\n*Data source: [appelsprojetsrecherche.fr]"
@@ -162,6 +249,8 @@ def main():
         f"{len(counts)} funders",
         "- [Closed calls](Closed-Calls) — past calls, to anticipate recurring "
         "ones",
+        "- [Applications tracker](Applications-Tracker) — what the lab has "
+        "applied to, and outcomes",
         "",
         "## 🧑‍🔬 [Postdoc fellowships](Postdoc-Fellowships)",
         "",
@@ -179,26 +268,44 @@ def main():
         f"*The **Grants** call lists are auto-generated from "
         f"[appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) "
         f"({len(grants)} calls, {len(active)} active — refreshed {stamp}). "
-        f"The programme, postdoc and PhD pages are hand-curated. "
+        f"The programme, postdoc, PhD and tracker pages are hand-curated. "
         f"Regenerate the call lists with `python3 update_wiki.py`.*",
     ]
     write("Home.md", "\n".join(home))
 
-    # --- Open calls (active only) ---
-    write(
-        "Open-Calls.md",
-        "\n".join(
-            [
-                "# Open & upcoming calls",
-                "",
-                f"{len(active)} calls currently open, upcoming or announced, "
-                "sorted by deadline.",
-                "",
-                table(active),
-                footer,
-            ]
-        ),
-    )
+    # --- Open calls (dated calls first, undated pre-announcements below) ---
+    open_calls = [
+        "# Open & upcoming calls",
+        "",
+        f"{len(active)} calls currently open, upcoming or announced "
+        f"({len(dated)} with a known deadline, {len(announced)} pre-announced "
+        "without dates yet). Each call that matches one of our curated grant "
+        "pages links to its **programme info** for eligibility/amount context.",
+        "",
+    ]
+    if previous_links is not None and new_calls:
+        open_calls += [
+            f"## 🆕 New since last refresh ({len(new_calls)})",
+            "",
+            table(new_calls),
+            "",
+        ]
+    open_calls += [
+        f"## 📅 Dated calls ({len(dated)})",
+        "",
+        "Sorted by deadline, soonest first.",
+        "",
+        table(dated),
+        "",
+        f"## 🔵 Announced — no dates yet ({len(announced)})",
+        "",
+        "Pre-announced by the funder but without a published opening/deadline "
+        "date yet — not actionable, just here so nothing falls off the radar.",
+        "",
+        table(announced),
+        footer,
+    ]
+    write("Open-Calls.md", "\n".join(open_calls))
 
     # --- All grants ---
     all_sorted = sorted(grants, key=sort_key)
@@ -269,6 +376,7 @@ def main():
                 "- [All grants](All-Grants)",
                 "- [Grants by funder](Grants-by-Funder)",
                 "- [Closed calls](Closed-Calls)",
+                "- [Applications tracker](Applications-Tracker)",
                 "",
                 "**🎓 Fellowships**",
                 "- [Postdoc fellowships](Postdoc-Fellowships)",

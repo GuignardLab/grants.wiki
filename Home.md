@@ -11,6 +11,7 @@ Project & team funding (agencies, foundations, EU).
 - [All grants](All-Grants) — full list of 137 calls
 - [Grants by funder](Grants-by-Funder) — grouped by the 23 funders
 - [Closed calls](Closed-Calls) — past calls, to anticipate recurring ones
+- [Applications tracker](Applications-Tracker) — what the lab has applied to, and outcomes
 
 ## 🧑‍🔬 [Postdoc fellowships](Postdoc-Fellowships)
 
@@ -25,4 +26,4 @@ Doctoral funding to do a PhD in France or a doctoral stay abroad.
 - [PhD fellowships](PhD-Fellowships)
 
 ---
-*The **Grants** call lists are auto-generated from [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) (137 calls, 56 active — refreshed 20 Jul 2026). The programme, postdoc and PhD pages are hand-curated. Regenerate the call lists with `python3 update_wiki.py`.*
+*The **Grants** call lists are auto-generated from [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) (137 calls, 56 active — refreshed 20 Jul 2026). The programme, postdoc, PhD and tracker pages are hand-curated. Regenerate the call lists with `python3 update_wiki.py`.*

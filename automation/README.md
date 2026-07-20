@@ -15,8 +15,14 @@ The wiki has two generators:
   marker is **preserved** the next time the page is regenerated, so hand-written
   comments are never overwritten by the generator.
 
-Neither generator touches the other's pages. To automate the weekly `update_wiki.py`
-run, pick **one** of the two options below.
+Neither generator touches the other's pages, but `update_wiki.py` does *import*
+`build_grant_pages.py`'s dataset (read-only) so that live calls from a funder with
+a curated page get a "programme info" link back to it — keep both files in the
+same directory. There's also a third, fully hand-curated page,
+**`Applications-Tracker.md`**, that tracks what the lab has applied to; neither
+generator ever writes to it.
+
+To automate the weekly `update_wiki.py` run, pick **one** of the two options below.
 
 ## Option A — GitHub Actions (recommended, runs in the cloud)
 

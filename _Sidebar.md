@@ -6,6 +6,7 @@
 - [All grants](All-Grants)
 - [Grants by funder](Grants-by-Funder)
 - [Closed calls](Closed-Calls)
+- [Applications tracker](Applications-Tracker)
 
 **🎓 Fellowships**
 - [Postdoc fellowships](Postdoc-Fellowships)
