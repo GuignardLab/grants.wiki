@@ -4,6 +4,7 @@
 
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
+| 🔴 Closed | ANR | [Appel à projets EIG Concert-Japan / Robotique IA pour des applications en environnement réel - 2027](https://www.appelsprojetsrecherche.fr/appel/1-anr-1978) ([programme info](Grant-ANR-other-instruments)) | 27 May 2026 | 22 Jul 2026 10:00 |
 | 🔴 Closed | ANR | [France 2030 : PEPR ICCARE – « Industries culturelles et créatives » - Appel à projets - 2025](https://www.appelsprojetsrecherche.fr/appel/1-anr-1922) ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 16 Jul 2026 11:00 |
 | 🔴 Closed | ANR | [Appel à candidatures Labels « Centre d’excellence » Évaluation des politiques publiques](https://www.appelsprojetsrecherche.fr/appel/1-anr-1976) ([programme info](Grant-ANR-other-instruments)) | 19 May 2026 | 06 Jul 2026 13:00 |
 | 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1927" title="France 2030 - PEPR Maths-Vives – &quot;Mathématiques en interaction, pour le Vivant, l’Environnement et la Société&quot; - Appel à projets - 2025">France 2030 - PEPR Maths-Vives – "Mathématiques en interaction, pour le Vivant, l’Environnement et la Société…</a> ([programme info](Grant-ANR-other-instruments)) | 23 Dec 2025 | 30 Jun 2026 11:00 |
@@ -79,7 +80,6 @@
 | 🔴 Closed | ANR | [4ème appel à projets transnational 2025 du Partenariat européen Clean Energy Transition (CETP)](https://www.appelsprojetsrecherche.fr/appel/1-anr-1855) ([programme info](Grant-ANR-other-instruments)) | 02 Jul 2025 | 09 Oct 2025 14:00 |
 | 🔴 Closed | INCa | [PRT-K](https://www.appelsprojetsrecherche.fr/appel/5-213) ([programme info](Grant-INCa)) | 05 Aug 2025 | 08 Oct 2025 16:00 |
 | 🔴 Closed | INCa | [PHRC-K](https://www.appelsprojetsrecherche.fr/appel/5-211) ([programme info](Grant-INCa)) | 05 Aug 2025 | 08 Oct 2025 16:00 |
-| 🔴 Closed | ANR | [France 2030 - PEPR ATLASea : "Un atlas des génomes marins" - appel à projets 2025](https://www.appelsprojetsrecherche.fr/appel/1-anr-1875) ([programme info](Grant-ANR-other-instruments)) | 17 Jul 2025 | 30 Sep 2025 11:00 |
 | 🔴 Closed | ADEME | [APR GRAINE - Production, valorisation des biomasses et préservation des écosystèmes](https://www.appelsprojetsrecherche.fr/appel/3-dsp000830) ([programme info](Grant-ADEME)) | 13 Jun 2025 | 26 Sep 2025 15:00 |
 | 🔴 Closed | INCa | [PEDIAMOD](https://www.appelsprojetsrecherche.fr/appel/5-212) ([programme info](Grant-INCa)) | 05 Aug 2025 | 10 Sep 2025 17:00 |
 | 🔴 Closed | INCa | [ChaireALCOOL](https://www.appelsprojetsrecherche.fr/appel/5-201) ([programme info](Grant-INCa)) | 07 May 2025 | 09 Sep 2025 16:00 |
@@ -88,4 +88,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 20 Jul 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 27 Jul 2026. Regenerate with `python3 update_wiki.py`.*

@@ -2,8 +2,8 @@
 
 | Funder | Calls | Open/Upcoming |
 | --- | --- | --- |
-| [ANR](#anr) | 62 | 17 |
-| [INCa](#inca) | 17 | 1 |
+| [ANR](#anr) | 64 | 19 |
+| [INCa](#inca) | 18 | 2 |
 | [ADEME](#ademe) | 12 | 1 |
 | [ANRS-MIE](#anrs-mie) | 6 | 3 |
 | [INSTITUT ROBERT BADINTER](#institut-robert-badinter) | 5 | 5 |
@@ -30,24 +30,25 @@
 
 | Status | Call | Opens | Deadline |
 | --- | --- | --- | --- |
-| 🟢 Open | [Appel à projets EIG Concert-Japan / Robotique IA pour des applications en environnement réel - 2027](https://www.appelsprojetsrecherche.fr/appel/1-anr-1978) ([programme info](Grant-ANR-other-instruments)) | 27 May 2026 | 22 Jul 2026 10:00 |
-| 🟢 Open | [AMI ASTRID Extrêmes Climatiques - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1981) ([programme info](Grant-ANR-other-instruments)) | 04 Jun 2026 | 31 Jul 2026 15:00 |
 | 🟢 Open | [Montage de réseaux scientifiques européens ou internationaux (MRSEI) - Edition 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1961) ([programme info](Grant-ANR-other-instruments)) | 17 Mar 2026 | 01 Sep 2026 13:00 |
 | 🟢 Open | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1980" title="France 2030 - PEPR Climat TRACCS &quot;Transformer la modélisation du climat pour les services climatiques&quot; - Appel à projets - 2026">France 2030 - PEPR Climat TRACCS "Transformer la modélisation du climat pour les services climatiques" - Appe…</a> ([programme info](Grant-ANR-other-instruments)) | 28 May 2026 | 03 Sep 2026 11:00 |
 | 🟢 Open | [France 2030 - PEPR SVA "Sélection Végétale Avancée" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1973) ([programme info](Grant-ANR-other-instruments)) | 30 Apr 2026 | 08 Sep 2026 11:00 |
+| 🟢 Open | [AMI ASTRID Extrêmes Climatiques - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1981) ([programme info](Grant-ANR-other-instruments)) | 04 Jun 2026 | 15 Sep 2026 15:00 |
 | 🟢 Open | [France 2030 - PEPR MOBIDEC : "Digitalisation et décarbonation des mobilités" - Appel à projets – 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1990) ([programme info](Grant-ANR-other-instruments)) | 01 Jul 2026 | 17 Sep 2026 11:00 |
 | 🟢 Open | [LabCom 2026 - Laboratoires communs organismes de recherche publics – PME, ETI et Start up](https://www.appelsprojetsrecherche.fr/appel/1-anr-1928) ([programme info](Grant-ANR-other-instruments)) | 23 Dec 2025 | 22 Sep 2026 17:00 |
 | 🟢 Open | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1974" title="Appel à projets de l’initiative PRIMA 2026 - Partenariat pour la recherche et l'innovation dans la région méditerranéenne - Section 2">Appel à projets de l’initiative PRIMA 2026 - Partenariat pour la recherche et l'innovation dans la région méd…</a> ([programme info](Grant-ANR-other-instruments)) | 12 May 2026 | 29 Sep 2026 13:00 |
+| 🟢 Open | [5e appel à projets transnational du partenariat européen - Clean Energy Transition Partnership (CETP)](https://www.appelsprojetsrecherche.fr/appel/1-anr-1996) ([programme info](Grant-ANR-other-instruments)) | 24 Jul 2026 | 08 Oct 2026 14:00 |
 | 🟢 Open | [AAPG - Appel à projets générique 2027](https://www.appelsprojetsrecherche.fr/appel/1-anr-1991) ([programme info](Grant-ANR-AAPG-Appel-a-projets-generique)) | 16 Jul 2026 | 13 Oct 2026 17:00 |
-| 🟢 Open | [France 2030 - PEPR PROPSY – "Psychiatrie de précision" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1985) ([programme info](Grant-ANR-other-instruments)) | 24 Jun 2026 | 15 Oct 2026 11:00 |
+| 🟢 Open | [France 2030 - PEPR PROPSY – "Psychiatrie de précision" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1985) ([programme info](Grant-ANR-other-instruments)) | 24 Jun 2026 | 10 Nov 2026 11:00 |
 | 🟠 Upcoming | [Pré-annonce : Appel à projets Transnational Conjoint Water4All 2026 "Gestion durable des ressources en eau"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1986) ([programme info](Grant-ANR-other-instruments)) | 08 Sep 2026 | 10 Nov 2026 14:00 |
 | 🟠 Upcoming | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1983" title="Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (BiodivFuture)">Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (Bi…</a> ([programme info](Grant-ANR-other-instruments)) | 09 Sep 2026 | 16 Nov 2026 13:00 |
+| 🟠 Upcoming | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1994" title="Pré-annonce : Quatrième appel à projets transnationaux co-financé du partenariat européen Sustainable Blue Economy Partnership (SBEP)">Pré-annonce : Quatrième appel à projets transnationaux co-financé du partenariat européen Sustainable Blue Ec…</a> ([programme info](Grant-ANR-other-instruments)) | 14 Sep 2026 | 16 Nov 2026 17:00 |
+| 🟢 Open | [France 2030 - PEPR GFM "Grands Fonds Marins" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1993) ([programme info](Grant-ANR-other-instruments)) | 21 Jul 2026 | 17 Nov 2026 11:00 |
 | 🟠 Upcoming | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1988" title="Pré-annonce : FOREST Pathways, édition 2027 &quot;Développer les connaissances et les solutions pour des forêts résilientes et pour un avenir durable fondé sur la forêt&quot;">Pré-annonce : FOREST Pathways, édition 2027 "Développer les connaissances et les solutions pour des forêts ré…</a> ([programme info](Grant-ANR-other-instruments)) | 15 Sep 2026 | 02 Dec 2026 13:00 |
 | 🟢 Open | [Percée JCJC 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1960) ([programme info](Grant-ANR-other-instruments)) | 17 Mar 2026 | 31 Dec 2026 23:59 |
 | 🟢 Open | [Soutien aux Réseaux Scientifiques Européens ou Internationaux - SRSEI 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1964) ([programme info](Grant-ANR-other-instruments)) | 17 Mar 2026 | 31 Dec 2026 23:59 |
 | 🟢 Open | [Jeton au Montage de Réseaux Scientifiques Européens ou Internationaux (J-MRSEI)](https://www.appelsprojetsrecherche.fr/appel/1-anr-1957) ([programme info](Grant-ANR-other-instruments)) | 18 Mar 2026 | 31 Dec 2026 23:59 |
 | 🔵 Announced | [Choose France for Science - Appel à manifestation d’intérêt - 2025](https://www.appelsprojetsrecherche.fr/appel/1-anr-1884) ([programme info](Grant-ANR-other-instruments)) | 08 Sep 2025 | — |
-| 🔴 Closed | [France 2030 - PEPR ATLASea : "Un atlas des génomes marins" - appel à projets 2025](https://www.appelsprojetsrecherche.fr/appel/1-anr-1875) ([programme info](Grant-ANR-other-instruments)) | 17 Jul 2025 | 30 Sep 2025 11:00 |
 | 🔴 Closed | [4ème appel à projets transnational 2025 du Partenariat européen Clean Energy Transition (CETP)](https://www.appelsprojetsrecherche.fr/appel/1-anr-1855) ([programme info](Grant-ANR-other-instruments)) | 02 Jul 2025 | 09 Oct 2025 14:00 |
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1863" title="Belmont Forum - RESILIENCE : Gestion de la vulnérabilité et de la résilience des systèmes socio-environnementaux dans les territoires exposés - 2025">Belmont Forum - RESILIENCE : Gestion de la vulnérabilité et de la résilience des systèmes socio-environnement…</a> ([programme info](Grant-ANR-other-instruments)) | 18 Jun 2025 | 07 Nov 2025 23:59 |
 | 🔴 Closed | [Appel à projets Transnational Conjoint Water4All 2025 « Eau et santé »](https://www.appelsprojetsrecherche.fr/appel/1-anr-1869) ([programme info](Grant-ANR-other-instruments)) | 12 Sep 2025 | 13 Nov 2025 15:00 |
@@ -92,12 +93,14 @@
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1927" title="France 2030 - PEPR Maths-Vives – &quot;Mathématiques en interaction, pour le Vivant, l’Environnement et la Société&quot; - Appel à projets - 2025">France 2030 - PEPR Maths-Vives – "Mathématiques en interaction, pour le Vivant, l’Environnement et la Société…</a> ([programme info](Grant-ANR-other-instruments)) | 23 Dec 2025 | 30 Jun 2026 11:00 |
 | 🔴 Closed | [Appel à candidatures Labels « Centre d’excellence » Évaluation des politiques publiques](https://www.appelsprojetsrecherche.fr/appel/1-anr-1976) ([programme info](Grant-ANR-other-instruments)) | 19 May 2026 | 06 Jul 2026 13:00 |
 | 🔴 Closed | [France 2030 : PEPR ICCARE – « Industries culturelles et créatives » - Appel à projets - 2025](https://www.appelsprojetsrecherche.fr/appel/1-anr-1922) ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 16 Jul 2026 11:00 |
+| 🔴 Closed | [Appel à projets EIG Concert-Japan / Robotique IA pour des applications en environnement réel - 2027](https://www.appelsprojetsrecherche.fr/appel/1-anr-1978) ([programme info](Grant-ANR-other-instruments)) | 27 May 2026 | 22 Jul 2026 10:00 |
 
 ## INCa
 
 | Status | Call | Opens | Deadline |
 | --- | --- | --- | --- |
 | 🟢 Open | [MTI-ONCOPED](https://www.appelsprojetsrecherche.fr/appel/5-250) ([programme info](Grant-INCa)) | 17 Jun 2026 | 08 Sep 2026 16:00 |
+| 🟢 Open | [PHRC-K](https://www.appelsprojetsrecherche.fr/appel/5-257) ([programme info](Grant-INCa)) | 24 Jul 2026 | 08 Oct 2026 16:00 |
 | 🔴 Closed | [OSIRIS](https://www.appelsprojetsrecherche.fr/appel/5-202) ([programme info](Grant-INCa)) | 13 May 2025 | 04 Sep 2025 16:00 |
 | 🔴 Closed | [PairPROSTATE](https://www.appelsprojetsrecherche.fr/appel/5-199) ([programme info](Grant-INCa)) | 06 May 2025 | 05 Sep 2025 12:00 |
 | 🔴 Closed | [ChaireALCOOL](https://www.appelsprojetsrecherche.fr/appel/5-201) ([programme info](Grant-INCa)) | 07 May 2025 | 09 Sep 2025 16:00 |
@@ -280,4 +283,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 20 Jul 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 27 Jul 2026. Regenerate with `python3 update_wiki.py`.*
