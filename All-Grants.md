@@ -1,6 +1,6 @@
 # All grants
 
-All 140 calls in the database, sorted by deadline.
+All 143 calls in the database, sorted by deadline.
 
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
@@ -89,11 +89,14 @@ All 140 calls in the database, sorted by deadline.
 | 🟢 Open | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1980" title="France 2030 - PEPR Climat TRACCS &quot;Transformer la modélisation du climat pour les services climatiques&quot; - Appel à projets - 2026">France 2030 - PEPR Climat TRACCS "Transformer la modélisation du climat pour les services climatiques" - Appe…</a> ([programme info](Grant-ANR-other-instruments)) | 28 May 2026 | 03 Sep 2026 11:00 |
 | 🟢 Open | ANR | [France 2030 - PEPR SVA "Sélection Végétale Avancée" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1973) ([programme info](Grant-ANR-other-instruments)) | 30 Apr 2026 | 08 Sep 2026 11:00 |
 | 🟢 Open | INCa | [MTI-ONCOPED](https://www.appelsprojetsrecherche.fr/appel/5-250) ([programme info](Grant-INCa)) | 17 Jun 2026 | 08 Sep 2026 16:00 |
+| 🟢 Open | INCa | [PEDIASEQ](https://www.appelsprojetsrecherche.fr/appel/5-258) ([programme info](Grant-INCa)) | 01 Jul 2026 | 08 Sep 2026 16:00 |
 | 🟢 Open | ANRS-MIE | [PEPR MIE 2026](https://www.appelsprojetsrecherche.fr/appel/2-9007252) | 08 Jun 2026 | 08 Sep 2026 23:59 |
+| 🟢 Open | ANR | [Tremplin – ERC Starting Grant (T-ERC StG) 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-2000) ([programme info](Grant-ANR-other-instruments)) | 31 Jul 2026 | 10 Sep 2026 13:00 |
 | 🟢 Open | ANR | [AMI ASTRID Extrêmes Climatiques - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1981) ([programme info](Grant-ANR-other-instruments)) | 04 Jun 2026 | 15 Sep 2026 15:00 |
 | 🟢 Open | ANRS-MIE | [2027-1](https://www.appelsprojetsrecherche.fr/appel/2-9021101) | 15 Jun 2026 | 15 Sep 2026 23:59 |
 | 🟢 Open | ANRS-MIE | [2027-1](https://www.appelsprojetsrecherche.fr/appel/2-9021102) | 15 Jun 2026 | 15 Sep 2026 23:59 |
 | 🟢 Open | ANR | [France 2030 - PEPR MOBIDEC : "Digitalisation et décarbonation des mobilités" - Appel à projets – 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1990) ([programme info](Grant-ANR-other-instruments)) | 01 Jul 2026 | 17 Sep 2026 11:00 |
+| 🟢 Open | ANR | [Premier appel à projets transnational du Partenariat Européen sur les matières premières – RAMP – appel 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1998) ([programme info](Grant-ANR-other-instruments)) | 27 Jul 2026 | 22 Sep 2026 15:00 |
 | 🟢 Open | ANR | [LabCom 2026 - Laboratoires communs organismes de recherche publics – PME, ETI et Start up](https://www.appelsprojetsrecherche.fr/appel/1-anr-1928) ([programme info](Grant-ANR-other-instruments)) | 23 Dec 2025 | 22 Sep 2026 17:00 |
 | 🟢 Open | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1974" title="Appel à projets de l’initiative PRIMA 2026 - Partenariat pour la recherche et l'innovation dans la région méditerranéenne - Section 2">Appel à projets de l’initiative PRIMA 2026 - Partenariat pour la recherche et l'innovation dans la région méd…</a> ([programme info](Grant-ANR-other-instruments)) | 12 May 2026 | 29 Sep 2026 13:00 |
 | 🟢 Open | ANR | [5e appel à projets transnational du partenariat européen - Clean Energy Transition Partnership (CETP)](https://www.appelsprojetsrecherche.fr/appel/1-anr-1996) ([programme info](Grant-ANR-other-instruments)) | 24 Jul 2026 | 08 Oct 2026 14:00 |
@@ -147,4 +150,4 @@ All 140 calls in the database, sorted by deadline.
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 27 Jul 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 03 Aug 2026. Regenerate with `python3 update_wiki.py`.*
