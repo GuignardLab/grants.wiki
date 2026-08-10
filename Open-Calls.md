@@ -2,14 +2,6 @@
 
 62 calls currently open, upcoming or announced (29 with a known deadline, 33 pre-announced without dates yet). Each call that matches one of our curated grant pages links to its **programme info** for eligibility/amount context.
 
-## 🆕 New since last refresh (3)
-
-| Status | Funder | Call | Opens | Deadline |
-| --- | --- | --- | --- | --- |
-| 🟢 Open | INCa | [PEDIASEQ](https://www.appelsprojetsrecherche.fr/appel/5-258) ([programme info](Grant-INCa)) | 01 Jul 2026 | 08 Sep 2026 16:00 |
-| 🟢 Open | ANR | [Tremplin – ERC Starting Grant (T-ERC StG) 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-2000) ([programme info](Grant-ANR-other-instruments)) | 31 Jul 2026 | 10 Sep 2026 13:00 |
-| 🟢 Open | ANR | [Premier appel à projets transnational du Partenariat Européen sur les matières premières – RAMP – appel 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1998) ([programme info](Grant-ANR-other-instruments)) | 27 Jul 2026 | 22 Sep 2026 15:00 |
-
 ## 📅 Dated calls (29)
 
 Sorted by deadline, soonest first.
@@ -88,4 +80,4 @@ Pre-announced by the funder but without a published opening/deadline date yet �
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 03 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 10 Aug 2026. Regenerate with `python3 update_wiki.py`.*

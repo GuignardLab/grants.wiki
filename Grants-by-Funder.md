@@ -2,7 +2,7 @@
 
 | Funder | Calls | Open/Upcoming |
 | --- | --- | --- |
-| [ANR](#anr) | 66 | 21 |
+| [ANR](#anr) | 65 | 21 |
 | [INCa](#inca) | 19 | 3 |
 | [ADEME](#ademe) | 12 | 1 |
 | [ANRS-MIE](#anrs-mie) | 6 | 3 |
@@ -61,7 +61,6 @@
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1888" title="Appel à projets transnationaux &quot;Stratégies pour de nouveaux traitements antimicrobiens et pour une meilleure adhérence aux protocoles thérapeutiques existants&quot; (OH-TREAT 2026)">Appel à projets transnationaux "Stratégies pour de nouveaux traitements antimicrobiens et pour une meilleure…</a> ([programme info](Grant-ANR-other-instruments)) | 18 Nov 2025 | 02 Feb 2026 13:00 |
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1905" title="THCS 2026 – Transformation des systèmes de santé – Réduire les inégalités d’accès et d’utilisation des services de santé et de soins">THCS 2026 – Transformation des systèmes de santé – Réduire les inégalités d’accès et d’utilisation des servic…</a> ([programme info](Grant-ANR-other-instruments)) | 21 Nov 2025 | 02 Feb 2026 14:00 |
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1892" title="Second appel à projets transnational : &quot;Long-term Joint Europe-Africa Research and Innovation Projects on Sustainable Energy&quot; (LEAP-SE)">Second appel à projets transnational : "Long-term Joint Europe-Africa Research and Innovation Projects on Sus…</a> ([programme info](Grant-ANR-other-instruments)) | 05 Dec 2025 | 05 Feb 2026 16:00 |
-| 🔴 Closed | [Appel à projets – FLASH : Virus Pox chez les ruminants d’élevage](https://www.appelsprojetsrecherche.fr/appel/1-anr-1936) ([programme info](Grant-ANR-other-instruments)) | 24 Dec 2025 | 05 Feb 2026 17:00 |
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1899" title="EP PerMed - CARMEN2026 - Appel à projets transnational conjoint 2026 - Médecine Personnalisée pour les maladies CARdiovasculaires, MEtaboliques et réNales">EP PerMed - CARMEN2026 - Appel à projets transnational conjoint 2026 - Médecine Personnalisée pour les maladi…</a> ([programme info](Grant-ANR-other-instruments)) | 05 Dec 2025 | 10 Feb 2026 14:00 |
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1894" title="FutureFoodS Appel 2025 : Accélérer la durabilité alimentaire grâce à l'évolution des habitudes alimentaires des ménages, à la confiance et à la transparence, et aux innovations dans les systèmes circulaires de transformation des aliments">FutureFoodS Appel 2025 : Accélérer la durabilité alimentaire grâce à l'évolution des habitudes alimentaires d…</a> ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 11 Feb 2026 13:00 |
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1896" title="ERDERA 2026 - Résoudre des cas non résolus dans des maladies génétiques et non génétiques rares grâce à la validation des variants et à de nouvelles approches technologiques">ERDERA 2026 - Résoudre des cas non résolus dans des maladies génétiques et non génétiques rares grâce à la va…</a> ([programme info](Grant-ANR-other-instruments)) | 10 Dec 2025 | 12 Feb 2026 14:00 |
@@ -286,4 +285,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 03 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 10 Aug 2026. Regenerate with `python3 update_wiki.py`.*

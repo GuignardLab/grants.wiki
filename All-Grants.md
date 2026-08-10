@@ -1,6 +1,6 @@
 # All grants
 
-All 143 calls in the database, sorted by deadline.
+All 142 calls in the database, sorted by deadline.
 
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,6 @@ All 143 calls in the database, sorted by deadline.
 | 🔴 Closed | ANRS-MIE | [Bourses de master - Réseau International 2026 – Programme Start](https://www.appelsprojetsrecherche.fr/appel/2-8090351) | 26 Nov 2025 | 02 Feb 2026 23:59 |
 | 🔴 Closed | Inserm | <a href="https://www.appelsprojetsrecherche.fr/appel/6-frft-doc2026" title="Soutien pour la formation à la recherche fondamentale et translationnelle en cancérologie Doctorat en science – FRFT-Doc">Soutien pour la formation à la recherche fondamentale et translationnelle en cancérologie Doctorat en science…</a> ([programme info](Grant-Inserm-calls)) | 16 Dec 2025 | 03 Feb 2026 23:59 |
 | 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1892" title="Second appel à projets transnational : &quot;Long-term Joint Europe-Africa Research and Innovation Projects on Sustainable Energy&quot; (LEAP-SE)">Second appel à projets transnational : "Long-term Joint Europe-Africa Research and Innovation Projects on Sus…</a> ([programme info](Grant-ANR-other-instruments)) | 05 Dec 2025 | 05 Feb 2026 16:00 |
-| 🔴 Closed | ANR | [Appel à projets – FLASH : Virus Pox chez les ruminants d’élevage](https://www.appelsprojetsrecherche.fr/appel/1-anr-1936) ([programme info](Grant-ANR-other-instruments)) | 24 Dec 2025 | 05 Feb 2026 17:00 |
 | 🔴 Closed | INCa | [AGIR-SP-Poumon](https://www.appelsprojetsrecherche.fr/appel/5-223) ([programme info](Grant-INCa)) | 14 Nov 2025 | 09 Feb 2026 16:00 |
 | 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1899" title="EP PerMed - CARMEN2026 - Appel à projets transnational conjoint 2026 - Médecine Personnalisée pour les maladies CARdiovasculaires, MEtaboliques et réNales">EP PerMed - CARMEN2026 - Appel à projets transnational conjoint 2026 - Médecine Personnalisée pour les maladi…</a> ([programme info](Grant-ANR-other-instruments)) | 05 Dec 2025 | 10 Feb 2026 14:00 |
 | 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1894" title="FutureFoodS Appel 2025 : Accélérer la durabilité alimentaire grâce à l'évolution des habitudes alimentaires des ménages, à la confiance et à la transparence, et aux innovations dans les systèmes circulaires de transformation des aliments">FutureFoodS Appel 2025 : Accélérer la durabilité alimentaire grâce à l'évolution des habitudes alimentaires d…</a> ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 11 Feb 2026 13:00 |
@@ -150,4 +149,4 @@ All 143 calls in the database, sorted by deadline.
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 03 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 10 Aug 2026. Regenerate with `python3 update_wiki.py`.*
