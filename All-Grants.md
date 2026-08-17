@@ -149,4 +149,4 @@ All 142 calls in the database, sorted by deadline.
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 10 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 17 Aug 2026. Regenerate with `python3 update_wiki.py`.*

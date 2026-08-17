@@ -26,4 +26,4 @@ Doctoral funding to do a PhD in France or a doctoral stay abroad.
 - [PhD fellowships](PhD-Fellowships)
 
 ---
-*The **Grants** call lists are auto-generated from [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) (142 calls, 62 active — refreshed 10 Aug 2026). The programme, postdoc, PhD and tracker pages are hand-curated. Regenerate the call lists with `python3 update_wiki.py`.*
+*The **Grants** call lists are auto-generated from [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) (142 calls, 62 active — refreshed 17 Aug 2026). The programme, postdoc, PhD and tracker pages are hand-curated. Regenerate the call lists with `python3 update_wiki.py`.*
