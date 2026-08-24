@@ -1,6 +1,6 @@
 # Closed calls
 
-80 closed calls, most recently closed first. Useful to spot recurring annual calls.
+79 closed calls, most recently closed first. Useful to spot recurring annual calls.
 
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,6 @@
 | 🔴 Closed | ANR | [Appel à projets ACCESS ERC STARTING GRANTS 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1930) ([programme info](Grant-ANR-other-instruments)) | 23 Dec 2025 | 24 Feb 2026 13:00 |
 | 🔴 Closed | ANR | [France 2030 - PEPR Cloud - "Fondements algorithmiques et applications pour les clouds de demain"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1919) ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 24 Feb 2026 11:00 |
 | 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1949" title="Partenariat AGROECOLOGY 2026 : Favoriser la diversité génétique des plantes et des animaux d’élevage et renforcer les capacités des agriculteurs à s’engager dans la transition agroécologique">Partenariat AGROECOLOGY 2026 : Favoriser la diversité génétique des plantes et des animaux d’élevage et renfo…</a> ([programme info](Grant-ANR-other-instruments)) | 19 Jan 2026 | 18 Feb 2026 14:00 |
-| 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1911" title="Appel à projets Science avec et pour la société : Co-construire les politiques publiques par l’expertise scientifique (SAPS - CPPE 2026)">Appel à projets Science avec et pour la société : Co-construire les politiques publiques par l’expertise scie…</a> ([programme info](Grant-ANR-other-instruments)) | 09 Dec 2025 | 17 Feb 2026 13:00 |
 | 🔴 Closed | INCa | [FILSEQ](https://www.appelsprojetsrecherche.fr/appel/5-224) ([programme info](Grant-INCa)) | 02 Dec 2025 | 16 Feb 2026 16:00 |
 | 🔴 Closed | ADEME | [APR GRAINE - Production, valorisation des biomasses et préservation des écosystèmes - Phase 2](https://www.appelsprojetsrecherche.fr/appel/3-dsp000925) ([programme info](Grant-ADEME)) | 01 Dec 2025 | 16 Feb 2026 15:00 |
 | 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1896" title="ERDERA 2026 - Résoudre des cas non résolus dans des maladies génétiques et non génétiques rares grâce à la validation des variants et à de nouvelles approches technologiques">ERDERA 2026 - Résoudre des cas non résolus dans des maladies génétiques et non génétiques rares grâce à la va…</a> ([programme info](Grant-ANR-other-instruments)) | 10 Dec 2025 | 12 Feb 2026 14:00 |
@@ -87,4 +86,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 17 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 24 Aug 2026. Regenerate with `python3 update_wiki.py`.*

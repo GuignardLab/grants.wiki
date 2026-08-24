@@ -2,7 +2,7 @@
 
 | Funder | Calls | Open/Upcoming |
 | --- | --- | --- |
-| [ANR](#anr) | 65 | 21 |
+| [ANR](#anr) | 64 | 21 |
 | [INCa](#inca) | 19 | 3 |
 | [ADEME](#ademe) | 12 | 1 |
 | [ANRS-MIE](#anrs-mie) | 6 | 3 |
@@ -31,10 +31,10 @@
 | Status | Call | Opens | Deadline |
 | --- | --- | --- | --- |
 | 🟢 Open | [Montage de réseaux scientifiques européens ou internationaux (MRSEI) - Edition 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1961) ([programme info](Grant-ANR-other-instruments)) | 17 Mar 2026 | 01 Sep 2026 13:00 |
-| 🟢 Open | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1980" title="France 2030 - PEPR Climat TRACCS &quot;Transformer la modélisation du climat pour les services climatiques&quot; - Appel à projets - 2026">France 2030 - PEPR Climat TRACCS "Transformer la modélisation du climat pour les services climatiques" - Appe…</a> ([programme info](Grant-ANR-other-instruments)) | 28 May 2026 | 03 Sep 2026 11:00 |
 | 🟢 Open | [France 2030 - PEPR SVA "Sélection Végétale Avancée" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1973) ([programme info](Grant-ANR-other-instruments)) | 30 Apr 2026 | 08 Sep 2026 11:00 |
 | 🟢 Open | [Tremplin – ERC Starting Grant (T-ERC StG) 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-2000) ([programme info](Grant-ANR-other-instruments)) | 31 Jul 2026 | 10 Sep 2026 13:00 |
 | 🟢 Open | [AMI ASTRID Extrêmes Climatiques - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1981) ([programme info](Grant-ANR-other-instruments)) | 04 Jun 2026 | 15 Sep 2026 15:00 |
+| 🟢 Open | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1980" title="France 2030 - PEPR Climat TRACCS &quot;Transformer la modélisation du climat pour les services climatiques&quot; - Appel à projets - 2026">France 2030 - PEPR Climat TRACCS "Transformer la modélisation du climat pour les services climatiques" - Appe…</a> ([programme info](Grant-ANR-other-instruments)) | 28 May 2026 | 17 Sep 2026 11:00 |
 | 🟢 Open | [France 2030 - PEPR MOBIDEC : "Digitalisation et décarbonation des mobilités" - Appel à projets – 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1990) ([programme info](Grant-ANR-other-instruments)) | 01 Jul 2026 | 17 Sep 2026 11:00 |
 | 🟢 Open | [Premier appel à projets transnational du Partenariat Européen sur les matières premières – RAMP – appel 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1998) ([programme info](Grant-ANR-other-instruments)) | 27 Jul 2026 | 22 Sep 2026 15:00 |
 | 🟢 Open | [LabCom 2026 - Laboratoires communs organismes de recherche publics – PME, ETI et Start up](https://www.appelsprojetsrecherche.fr/appel/1-anr-1928) ([programme info](Grant-ANR-other-instruments)) | 23 Dec 2025 | 22 Sep 2026 17:00 |
@@ -64,7 +64,6 @@
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1899" title="EP PerMed - CARMEN2026 - Appel à projets transnational conjoint 2026 - Médecine Personnalisée pour les maladies CARdiovasculaires, MEtaboliques et réNales">EP PerMed - CARMEN2026 - Appel à projets transnational conjoint 2026 - Médecine Personnalisée pour les maladi…</a> ([programme info](Grant-ANR-other-instruments)) | 05 Dec 2025 | 10 Feb 2026 14:00 |
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1894" title="FutureFoodS Appel 2025 : Accélérer la durabilité alimentaire grâce à l'évolution des habitudes alimentaires des ménages, à la confiance et à la transparence, et aux innovations dans les systèmes circulaires de transformation des aliments">FutureFoodS Appel 2025 : Accélérer la durabilité alimentaire grâce à l'évolution des habitudes alimentaires d…</a> ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 11 Feb 2026 13:00 |
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1896" title="ERDERA 2026 - Résoudre des cas non résolus dans des maladies génétiques et non génétiques rares grâce à la validation des variants et à de nouvelles approches technologiques">ERDERA 2026 - Résoudre des cas non résolus dans des maladies génétiques et non génétiques rares grâce à la va…</a> ([programme info](Grant-ANR-other-instruments)) | 10 Dec 2025 | 12 Feb 2026 14:00 |
-| 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1911" title="Appel à projets Science avec et pour la société : Co-construire les politiques publiques par l’expertise scientifique (SAPS - CPPE 2026)">Appel à projets Science avec et pour la société : Co-construire les politiques publiques par l’expertise scie…</a> ([programme info](Grant-ANR-other-instruments)) | 09 Dec 2025 | 17 Feb 2026 13:00 |
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1949" title="Partenariat AGROECOLOGY 2026 : Favoriser la diversité génétique des plantes et des animaux d’élevage et renforcer les capacités des agriculteurs à s’engager dans la transition agroécologique">Partenariat AGROECOLOGY 2026 : Favoriser la diversité génétique des plantes et des animaux d’élevage et renfo…</a> ([programme info](Grant-ANR-other-instruments)) | 19 Jan 2026 | 18 Feb 2026 14:00 |
 | 🔴 Closed | [France 2030 - PEPR Cloud - "Fondements algorithmiques et applications pour les clouds de demain"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1919) ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 24 Feb 2026 11:00 |
 | 🔴 Closed | [Appel à projets ACCESS ERC STARTING GRANTS 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1930) ([programme info](Grant-ANR-other-instruments)) | 23 Dec 2025 | 24 Feb 2026 13:00 |
@@ -285,4 +284,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 17 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 24 Aug 2026. Regenerate with `python3 update_wiki.py`.*

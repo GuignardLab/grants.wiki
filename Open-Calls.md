@@ -9,7 +9,6 @@ Sorted by deadline, soonest first.
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
 | 🟢 Open | ANR | [Montage de réseaux scientifiques européens ou internationaux (MRSEI) - Edition 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1961) ([programme info](Grant-ANR-other-instruments)) | 17 Mar 2026 | 01 Sep 2026 13:00 |
-| 🟢 Open | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1980" title="France 2030 - PEPR Climat TRACCS &quot;Transformer la modélisation du climat pour les services climatiques&quot; - Appel à projets - 2026">France 2030 - PEPR Climat TRACCS "Transformer la modélisation du climat pour les services climatiques" - Appe…</a> ([programme info](Grant-ANR-other-instruments)) | 28 May 2026 | 03 Sep 2026 11:00 |
 | 🟢 Open | ANR | [France 2030 - PEPR SVA "Sélection Végétale Avancée" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1973) ([programme info](Grant-ANR-other-instruments)) | 30 Apr 2026 | 08 Sep 2026 11:00 |
 | 🟢 Open | INCa | [MTI-ONCOPED](https://www.appelsprojetsrecherche.fr/appel/5-250) ([programme info](Grant-INCa)) | 17 Jun 2026 | 08 Sep 2026 16:00 |
 | 🟢 Open | INCa | [PEDIASEQ](https://www.appelsprojetsrecherche.fr/appel/5-258) ([programme info](Grant-INCa)) | 01 Jul 2026 | 08 Sep 2026 16:00 |
@@ -18,6 +17,7 @@ Sorted by deadline, soonest first.
 | 🟢 Open | ANR | [AMI ASTRID Extrêmes Climatiques - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1981) ([programme info](Grant-ANR-other-instruments)) | 04 Jun 2026 | 15 Sep 2026 15:00 |
 | 🟢 Open | ANRS-MIE | [2027-1](https://www.appelsprojetsrecherche.fr/appel/2-9021101) | 15 Jun 2026 | 15 Sep 2026 23:59 |
 | 🟢 Open | ANRS-MIE | [2027-1](https://www.appelsprojetsrecherche.fr/appel/2-9021102) | 15 Jun 2026 | 15 Sep 2026 23:59 |
+| 🟢 Open | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1980" title="France 2030 - PEPR Climat TRACCS &quot;Transformer la modélisation du climat pour les services climatiques&quot; - Appel à projets - 2026">France 2030 - PEPR Climat TRACCS "Transformer la modélisation du climat pour les services climatiques" - Appe…</a> ([programme info](Grant-ANR-other-instruments)) | 28 May 2026 | 17 Sep 2026 11:00 |
 | 🟢 Open | ANR | [France 2030 - PEPR MOBIDEC : "Digitalisation et décarbonation des mobilités" - Appel à projets – 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1990) ([programme info](Grant-ANR-other-instruments)) | 01 Jul 2026 | 17 Sep 2026 11:00 |
 | 🟢 Open | ANR | [Premier appel à projets transnational du Partenariat Européen sur les matières premières – RAMP – appel 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1998) ([programme info](Grant-ANR-other-instruments)) | 27 Jul 2026 | 22 Sep 2026 15:00 |
 | 🟢 Open | ANR | [LabCom 2026 - Laboratoires communs organismes de recherche publics – PME, ETI et Start up](https://www.appelsprojetsrecherche.fr/appel/1-anr-1928) ([programme info](Grant-ANR-other-instruments)) | 23 Dec 2025 | 22 Sep 2026 17:00 |
@@ -80,4 +80,4 @@ Pre-announced by the funder but without a published opening/deadline date yet �
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 17 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 24 Aug 2026. Regenerate with `python3 update_wiki.py`.*
