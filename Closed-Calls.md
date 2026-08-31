@@ -1,6 +1,6 @@
 # Closed calls
 
-79 closed calls, most recently closed first. Useful to spot recurring annual calls.
+78 closed calls, most recently closed first. Useful to spot recurring annual calls.
 
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
@@ -45,7 +45,6 @@
 | 🔴 Closed | ADEME | [Appel à projets Thèses – Édition 2026](https://www.appelsprojetsrecherche.fr/appel/3-dsp000934) ([programme info](Grant-ADEME)) | 10 Dec 2025 | 02 Mar 2026 16:00 |
 | 🔴 Closed | ANR | [ASTRID 2026 : Accompagnement Spécifique des Travaux de Recherches d’intérêt Défense](https://www.appelsprojetsrecherche.fr/appel/1-anr-1920) ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 02 Mar 2026 15:00 |
 | 🔴 Closed | Inserm | <a href="https://www.appelsprojetsrecherche.fr/appel/6-mcmp2026" title="Approches interdisciplinaires des processus oncogéniques :  Exploration fonctionnelle du microenvironnement des cancers de mauvais pronostic - MCMP">Approches interdisciplinaires des processus oncogéniques :  Exploration fonctionnelle du microenvironnement d…</a> ([programme info](Grant-Inserm-calls)) | 08 Jan 2026 | 26 Feb 2026 23:59 |
-| 🔴 Closed | ANR | [Appel à projets ACCESS ERC STARTING GRANTS 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1930) ([programme info](Grant-ANR-other-instruments)) | 23 Dec 2025 | 24 Feb 2026 13:00 |
 | 🔴 Closed | ANR | [France 2030 - PEPR Cloud - "Fondements algorithmiques et applications pour les clouds de demain"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1919) ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 24 Feb 2026 11:00 |
 | 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1949" title="Partenariat AGROECOLOGY 2026 : Favoriser la diversité génétique des plantes et des animaux d’élevage et renforcer les capacités des agriculteurs à s’engager dans la transition agroécologique">Partenariat AGROECOLOGY 2026 : Favoriser la diversité génétique des plantes et des animaux d’élevage et renfo…</a> ([programme info](Grant-ANR-other-instruments)) | 19 Jan 2026 | 18 Feb 2026 14:00 |
 | 🔴 Closed | INCa | [FILSEQ](https://www.appelsprojetsrecherche.fr/appel/5-224) ([programme info](Grant-INCa)) | 02 Dec 2025 | 16 Feb 2026 16:00 |
@@ -86,4 +85,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 24 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 31 Aug 2026. Regenerate with `python3 update_wiki.py`.*

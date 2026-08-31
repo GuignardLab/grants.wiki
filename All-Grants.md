@@ -1,6 +1,6 @@
 # All grants
 
-All 141 calls in the database, sorted by deadline.
+All 140 calls in the database, sorted by deadline.
 
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
@@ -41,7 +41,6 @@ All 141 calls in the database, sorted by deadline.
 | 🔴 Closed | INCa | [FILSEQ](https://www.appelsprojetsrecherche.fr/appel/5-224) ([programme info](Grant-INCa)) | 02 Dec 2025 | 16 Feb 2026 16:00 |
 | 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1949" title="Partenariat AGROECOLOGY 2026 : Favoriser la diversité génétique des plantes et des animaux d’élevage et renforcer les capacités des agriculteurs à s’engager dans la transition agroécologique">Partenariat AGROECOLOGY 2026 : Favoriser la diversité génétique des plantes et des animaux d’élevage et renfo…</a> ([programme info](Grant-ANR-other-instruments)) | 19 Jan 2026 | 18 Feb 2026 14:00 |
 | 🔴 Closed | ANR | [France 2030 - PEPR Cloud - "Fondements algorithmiques et applications pour les clouds de demain"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1919) ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 24 Feb 2026 11:00 |
-| 🔴 Closed | ANR | [Appel à projets ACCESS ERC STARTING GRANTS 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1930) ([programme info](Grant-ANR-other-instruments)) | 23 Dec 2025 | 24 Feb 2026 13:00 |
 | 🔴 Closed | Inserm | <a href="https://www.appelsprojetsrecherche.fr/appel/6-mcmp2026" title="Approches interdisciplinaires des processus oncogéniques :  Exploration fonctionnelle du microenvironnement des cancers de mauvais pronostic - MCMP">Approches interdisciplinaires des processus oncogéniques :  Exploration fonctionnelle du microenvironnement d…</a> ([programme info](Grant-Inserm-calls)) | 08 Jan 2026 | 26 Feb 2026 23:59 |
 | 🔴 Closed | ANR | [ASTRID 2026 : Accompagnement Spécifique des Travaux de Recherches d’intérêt Défense](https://www.appelsprojetsrecherche.fr/appel/1-anr-1920) ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 02 Mar 2026 15:00 |
 | 🔴 Closed | ADEME | [Appel à projets Thèses – Édition 2026](https://www.appelsprojetsrecherche.fr/appel/3-dsp000934) ([programme info](Grant-ADEME)) | 10 Dec 2025 | 02 Mar 2026 16:00 |
@@ -126,10 +125,10 @@ All 141 calls in the database, sorted by deadline.
 | 🔵 Announced | Groupe interrégional de recherche clinique et innovation (GIRCI) Île-de-France | [Appel à projets Recherche en Soins (APRESO) Île-de-France](https://www.appelsprojetsrecherche.fr/appel/48-girciidf-002) | — | — |
 | 🔵 Announced | Anses | [Appel à projets de recherche "environnement-santé-travail"](https://www.appelsprojetsrecherche.fr/appel/30-anses-32545902-03) | — | — |
 | 🔵 Announced | Fondation Pour l'Audition | <a href="https://www.appelsprojetsrecherche.fr/appel/34-fpa00-17672905-004" title="Appel à projets de recherche appliquée 2026 &quot;Mieux accompagner les personnes concernées par un trouble de l'audition&quot;">Appel à projets de recherche appliquée 2026 "Mieux accompagner les personnes concernées par un trouble de l'a…</a> ([programme info](Grant-Fondation-Pour-lAudition)) | — | — |
+| 🔵 Announced | Institut Français de Finlande | [Appel à projets franco-finlandais Maupertuis 2027](https://www.appelsprojetsrecherche.fr/appel/15-iff0003) | — | — |
 | 🔵 Announced | Fondation Pour l'Audition | [Appel à projets laboratoires](https://www.appelsprojetsrecherche.fr/appel/34-fpa00-17672905-003) ([programme info](Grant-Fondation-Pour-lAudition)) | — | — |
 | 🔵 Announced | France Parkinson | <a href="https://www.appelsprojetsrecherche.fr/appel/30-fp000-15839702-03" title="Appels à projets de l'Association France Parkinson, en Sciences Médicales, Cliniques et Fondamentales 2026 et en Sciences Humaines et Sociales 2026">Appels à projets de l'Association France Parkinson, en Sciences Médicales, Cliniques et Fondamentales 2026 et…</a> | — | — |
 | 🔵 Announced | Fondation Pour l'Audition | [Appels à projets recherche clinique](https://www.appelsprojetsrecherche.fr/appel/34-fpa00-17672905-005) ([programme info](Grant-Fondation-Pour-lAudition)) | — | — |
-| 🔵 Announced | Fondation SILAB - Jean PAUFIQUE | [Approche multidisciplinaire de la physiopathologie  de la peau : du fondamental à l’appliqué](https://www.appelsprojetsrecherche.fr/appel/45-fsilab0001) | — | — |
 | 🔵 Announced | INSTITUT ROBERT BADINTER | [Besoins, demandes et attentes de justice 6e édition](https://www.appelsprojetsrecherche.fr/appel/18-irb-11847180-21) | — | — |
 | 🔵 Announced | INSTITUT ROBERT BADINTER | [Cybercriminalité : identifier, analyser et comprendre le phénomène et ses acteurs](https://www.appelsprojetsrecherche.fr/appel/18-irb-11847180-19) | — | — |
 | 🔵 Announced | INSTITUT ROBERT BADINTER | [Justice et environnement](https://www.appelsprojetsrecherche.fr/appel/18-irb-11847180-20) | — | — |
@@ -148,4 +147,4 @@ All 141 calls in the database, sorted by deadline.
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 24 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 31 Aug 2026. Regenerate with `python3 update_wiki.py`.*

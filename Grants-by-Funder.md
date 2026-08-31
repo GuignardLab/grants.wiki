@@ -2,7 +2,7 @@
 
 | Funder | Calls | Open/Upcoming |
 | --- | --- | --- |
-| [ANR](#anr) | 64 | 21 |
+| [ANR](#anr) | 63 | 21 |
 | [INCa](#inca) | 19 | 3 |
 | [ADEME](#ademe) | 12 | 1 |
 | [ANRS-MIE](#anrs-mie) | 6 | 3 |
@@ -20,9 +20,9 @@
 | [Ecophyto 2030 – Axe Recherche, Innovation, Formation](#ecophyto-2030--axe-recherche-innovation-formation) | 1 | 1 |
 | [FC3R](#fc3r) | 1 | 1 |
 | [FRB](#frb) | 1 | 0 |
-| [Fondation SILAB - Jean PAUFIQUE](#fondation-silab---jean-paufique) | 1 | 1 |
 | [Fonds de dotation Patrick de Brou de Laurière](#fonds-de-dotation-patrick-de-brou-de-laurière) | 1 | 1 |
 | [France Parkinson](#france-parkinson) | 1 | 1 |
+| [Institut Français de Finlande](#institut-français-de-finlande) | 1 | 1 |
 | [Région Auvergne-Rhône-Alpes](#région-auvergne-rhône-alpes) | 1 | 1 |
 | [Région Pays de la Loire](#région-pays-de-la-loire) | 1 | 1 |
 
@@ -66,7 +66,6 @@
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1896" title="ERDERA 2026 - Résoudre des cas non résolus dans des maladies génétiques et non génétiques rares grâce à la validation des variants et à de nouvelles approches technologiques">ERDERA 2026 - Résoudre des cas non résolus dans des maladies génétiques et non génétiques rares grâce à la va…</a> ([programme info](Grant-ANR-other-instruments)) | 10 Dec 2025 | 12 Feb 2026 14:00 |
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1949" title="Partenariat AGROECOLOGY 2026 : Favoriser la diversité génétique des plantes et des animaux d’élevage et renforcer les capacités des agriculteurs à s’engager dans la transition agroécologique">Partenariat AGROECOLOGY 2026 : Favoriser la diversité génétique des plantes et des animaux d’élevage et renfo…</a> ([programme info](Grant-ANR-other-instruments)) | 19 Jan 2026 | 18 Feb 2026 14:00 |
 | 🔴 Closed | [France 2030 - PEPR Cloud - "Fondements algorithmiques et applications pour les clouds de demain"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1919) ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 24 Feb 2026 11:00 |
-| 🔴 Closed | [Appel à projets ACCESS ERC STARTING GRANTS 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1930) ([programme info](Grant-ANR-other-instruments)) | 23 Dec 2025 | 24 Feb 2026 13:00 |
 | 🔴 Closed | [ASTRID 2026 : Accompagnement Spécifique des Travaux de Recherches d’intérêt Défense](https://www.appelsprojetsrecherche.fr/appel/1-anr-1920) ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 02 Mar 2026 15:00 |
 | 🔴 Closed | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1924" title="France 2030 - PEPR SPIN &quot;Innovations spintroniques pour un numérique frugal, agile et durable&quot; - Appel à projets 2025">France 2030 - PEPR SPIN "Innovations spintroniques pour un numérique frugal, agile et durable" - Appel à proj…</a> ([programme info](Grant-ANR-other-instruments)) | 19 Dec 2025 | 03 Mar 2026 11:00 |
 | 🔴 Closed | [FRAL 2026 - Appel à projets franco-allemand en sciences humaines et sociales](https://www.appelsprojetsrecherche.fr/appel/1-anr-1909) ([programme info](Grant-ANR-other-instruments)) | 05 Dec 2025 | 05 Mar 2026 13:00 |
@@ -252,12 +251,6 @@
 | --- | --- | --- | --- |
 | 🔴 Closed | [[Appel à projets - FRB / OFB-ONB] Nouveaux indicateurs pour l'Observatoire national de la biodiversité (ONB)](https://www.appelsprojetsrecherche.fr/appel/24-aap-frb-ofb-onb-indicateurs-2025) | 25 Aug 2025 | 30 Oct 2025 00:00 |
 
-## Fondation SILAB - Jean PAUFIQUE
-
-| Status | Call | Opens | Deadline |
-| --- | --- | --- | --- |
-| 🔵 Announced | [Approche multidisciplinaire de la physiopathologie  de la peau : du fondamental à l’appliqué](https://www.appelsprojetsrecherche.fr/appel/45-fsilab0001) | — | — |
-
 ## Fonds de dotation Patrick de Brou de Laurière
 
 | Status | Call | Opens | Deadline |
@@ -269,6 +262,12 @@
 | Status | Call | Opens | Deadline |
 | --- | --- | --- | --- |
 | 🔵 Announced | <a href="https://www.appelsprojetsrecherche.fr/appel/30-fp000-15839702-03" title="Appels à projets de l'Association France Parkinson, en Sciences Médicales, Cliniques et Fondamentales 2026 et en Sciences Humaines et Sociales 2026">Appels à projets de l'Association France Parkinson, en Sciences Médicales, Cliniques et Fondamentales 2026 et…</a> | — | — |
+
+## Institut Français de Finlande
+
+| Status | Call | Opens | Deadline |
+| --- | --- | --- | --- |
+| 🔵 Announced | [Appel à projets franco-finlandais Maupertuis 2027](https://www.appelsprojetsrecherche.fr/appel/15-iff0003) | — | — |
 
 ## Région Auvergne-Rhône-Alpes
 
@@ -284,4 +283,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 24 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 31 Aug 2026. Regenerate with `python3 update_wiki.py`.*

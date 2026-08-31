@@ -12,4 +12,4 @@
 - [Postdoc fellowships](Postdoc-Fellowships)
 - [PhD fellowships](PhD-Fellowships)
 
-*Updated 24 Aug 2026*
+*Updated 31 Aug 2026*

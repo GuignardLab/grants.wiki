@@ -2,6 +2,12 @@
 
 62 calls currently open, upcoming or announced (29 with a known deadline, 33 pre-announced without dates yet). Each call that matches one of our curated grant pages links to its **programme info** for eligibility/amount context.
 
+## 🆕 New since last refresh (1)
+
+| Status | Funder | Call | Opens | Deadline |
+| --- | --- | --- | --- | --- |
+| 🔵 Announced | Institut Français de Finlande | [Appel à projets franco-finlandais Maupertuis 2027](https://www.appelsprojetsrecherche.fr/appel/15-iff0003) | — | — |
+
 ## 📅 Dated calls (29)
 
 Sorted by deadline, soonest first.
@@ -58,7 +64,6 @@ Pre-announced by the funder but without a published opening/deadline date yet �
 | 🔵 Announced | Fondation Pour l'Audition | <a href="https://www.appelsprojetsrecherche.fr/appel/34-fpa00-17672905-004" title="Appel à projets de recherche appliquée 2026 &quot;Mieux accompagner les personnes concernées par un trouble de l'audition&quot;">Appel à projets de recherche appliquée 2026 "Mieux accompagner les personnes concernées par un trouble de l'a…</a> ([programme info](Grant-Fondation-Pour-lAudition)) | — | — |
 | 🔵 Announced | Fondation Pour l'Audition | [Appel à projets laboratoires](https://www.appelsprojetsrecherche.fr/appel/34-fpa00-17672905-003) ([programme info](Grant-Fondation-Pour-lAudition)) | — | — |
 | 🔵 Announced | Fondation Pour l'Audition | [Appels à projets recherche clinique](https://www.appelsprojetsrecherche.fr/appel/34-fpa00-17672905-005) ([programme info](Grant-Fondation-Pour-lAudition)) | — | — |
-| 🔵 Announced | Fondation SILAB - Jean PAUFIQUE | [Approche multidisciplinaire de la physiopathologie  de la peau : du fondamental à l’appliqué](https://www.appelsprojetsrecherche.fr/appel/45-fsilab0001) | — | — |
 | 🔵 Announced | Fondation de France | [Recherche clinique et fondamentale sur les maladies cardiovasculaires](https://www.appelsprojetsrecherche.fr/appel/20-fdf00-13068601-004) ([programme info](Grant-Fondation-de-France)) | — | — |
 | 🔵 Announced | Fondation de France | [Recherche collaborative sur les maladies psychiatriques](https://www.appelsprojetsrecherche.fr/appel/20-fdf00-13068601-003) ([programme info](Grant-Fondation-de-France)) | — | — |
 | 🔵 Announced | Fondation de France | [Recherche fondamentale et translationnelle sur le cancer :  étude des résistances aux traitements](https://www.appelsprojetsrecherche.fr/appel/20-fdf00-13068601-002) ([programme info](Grant-Fondation-de-France)) | — | — |
@@ -74,10 +79,11 @@ Pre-announced by the funder but without a published opening/deadline date yet �
 | 🔵 Announced | INSTITUT ROBERT BADINTER | [Justice et environnement](https://www.appelsprojetsrecherche.fr/appel/18-irb-11847180-20) | — | — |
 | 🔵 Announced | INSTITUT ROBERT BADINTER | [Justice et État de droit : les fondements de la légitimité des juges](https://www.appelsprojetsrecherche.fr/appel/18-irb-11847180-18) | — | — |
 | 🔵 Announced | INSTITUT ROBERT BADINTER | [Vulnérabilités de l’enfance](https://www.appelsprojetsrecherche.fr/appel/18-irb-11847180-17) | — | — |
+| 🔵 Announced | Institut Français de Finlande | [Appel à projets franco-finlandais Maupertuis 2027](https://www.appelsprojetsrecherche.fr/appel/15-iff0003) | — | — |
 | 🔵 Announced | Maison des Sciences de l’Homme Paris Nord | [Appel à projets 2027 MSH Paris Nord](https://www.appelsprojetsrecherche.fr/appel/9-13043585-08) | — | — |
 | 🔵 Announced | Maison des Sciences de l’Homme Paris Nord | [Appel à projets 2027 commun Plaine Commune et MSH Paris Nord](https://www.appelsprojetsrecherche.fr/appel/9-msh-13043585-09) | — | — |
 | 🔵 Announced | Maison des Sciences de l’Homme Paris Nord | [Politique (s) publique (s), territoires et mutations sociales](https://www.appelsprojetsrecherche.fr/appel/9-mshpn-13043585-10) | — | — |
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 24 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 31 Aug 2026. Regenerate with `python3 update_wiki.py`.*
