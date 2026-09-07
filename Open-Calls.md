@@ -1,20 +1,13 @@
 # Open & upcoming calls
 
-62 calls currently open, upcoming or announced (29 with a known deadline, 33 pre-announced without dates yet). Each call that matches one of our curated grant pages links to its **programme info** for eligibility/amount context.
+61 calls currently open, upcoming or announced (28 with a known deadline, 33 pre-announced without dates yet). Each call that matches one of our curated grant pages links to its **programme info** for eligibility/amount context.
 
-## 🆕 New since last refresh (1)
-
-| Status | Funder | Call | Opens | Deadline |
-| --- | --- | --- | --- | --- |
-| 🔵 Announced | Institut Français de Finlande | [Appel à projets franco-finlandais Maupertuis 2027](https://www.appelsprojetsrecherche.fr/appel/15-iff0003) | — | — |
-
-## 📅 Dated calls (29)
+## 📅 Dated calls (28)
 
 Sorted by deadline, soonest first.
 
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
-| 🟢 Open | ANR | [Montage de réseaux scientifiques européens ou internationaux (MRSEI) - Edition 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1961) ([programme info](Grant-ANR-other-instruments)) | 17 Mar 2026 | 01 Sep 2026 13:00 |
 | 🟢 Open | ANR | [France 2030 - PEPR SVA "Sélection Végétale Avancée" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1973) ([programme info](Grant-ANR-other-instruments)) | 30 Apr 2026 | 08 Sep 2026 11:00 |
 | 🟢 Open | INCa | [MTI-ONCOPED](https://www.appelsprojetsrecherche.fr/appel/5-250) ([programme info](Grant-INCa)) | 17 Jun 2026 | 08 Sep 2026 16:00 |
 | 🟢 Open | INCa | [PEDIASEQ](https://www.appelsprojetsrecherche.fr/appel/5-258) ([programme info](Grant-INCa)) | 01 Jul 2026 | 08 Sep 2026 16:00 |
@@ -86,4 +79,4 @@ Pre-announced by the funder but without a published opening/deadline date yet �
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 31 Aug 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 07 Sep 2026. Regenerate with `python3 update_wiki.py`.*
