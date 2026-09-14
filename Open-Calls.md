@@ -1,18 +1,13 @@
 # Open & upcoming calls
 
-61 calls currently open, upcoming or announced (28 with a known deadline, 33 pre-announced without dates yet). Each call that matches one of our curated grant pages links to its **programme info** for eligibility/amount context.
+56 calls currently open, upcoming or announced (23 with a known deadline, 33 pre-announced without dates yet). Each call that matches one of our curated grant pages links to its **programme info** for eligibility/amount context.
 
-## 📅 Dated calls (28)
+## 📅 Dated calls (23)
 
 Sorted by deadline, soonest first.
 
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
-| 🟢 Open | ANR | [France 2030 - PEPR SVA "Sélection Végétale Avancée" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1973) ([programme info](Grant-ANR-other-instruments)) | 30 Apr 2026 | 08 Sep 2026 11:00 |
-| 🟢 Open | INCa | [MTI-ONCOPED](https://www.appelsprojetsrecherche.fr/appel/5-250) ([programme info](Grant-INCa)) | 17 Jun 2026 | 08 Sep 2026 16:00 |
-| 🟢 Open | INCa | [PEDIASEQ](https://www.appelsprojetsrecherche.fr/appel/5-258) ([programme info](Grant-INCa)) | 01 Jul 2026 | 08 Sep 2026 16:00 |
-| 🟢 Open | ANRS-MIE | [PEPR MIE 2026](https://www.appelsprojetsrecherche.fr/appel/2-9007252) | 08 Jun 2026 | 08 Sep 2026 23:59 |
-| 🟢 Open | ANR | [Tremplin – ERC Starting Grant (T-ERC StG) 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-2000) ([programme info](Grant-ANR-other-instruments)) | 31 Jul 2026 | 10 Sep 2026 13:00 |
 | 🟢 Open | ANR | [AMI ASTRID Extrêmes Climatiques - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1981) ([programme info](Grant-ANR-other-instruments)) | 04 Jun 2026 | 15 Sep 2026 15:00 |
 | 🟢 Open | ANRS-MIE | [2027-1](https://www.appelsprojetsrecherche.fr/appel/2-9021101) | 15 Jun 2026 | 15 Sep 2026 23:59 |
 | 🟢 Open | ANRS-MIE | [2027-1](https://www.appelsprojetsrecherche.fr/appel/2-9021102) | 15 Jun 2026 | 15 Sep 2026 23:59 |
@@ -25,8 +20,8 @@ Sorted by deadline, soonest first.
 | 🟢 Open | INCa | [PHRC-K](https://www.appelsprojetsrecherche.fr/appel/5-257) ([programme info](Grant-INCa)) | 24 Jul 2026 | 08 Oct 2026 16:00 |
 | 🟢 Open | ANR | [AAPG - Appel à projets générique 2027](https://www.appelsprojetsrecherche.fr/appel/1-anr-1991) ([programme info](Grant-ANR-AAPG-Appel-a-projets-generique)) | 16 Jul 2026 | 13 Oct 2026 17:00 |
 | 🟢 Open | ANR | [France 2030 - PEPR PROPSY – "Psychiatrie de précision" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1985) ([programme info](Grant-ANR-other-instruments)) | 24 Jun 2026 | 10 Nov 2026 11:00 |
-| 🟠 Upcoming | ANR | [Pré-annonce : Appel à projets Transnational Conjoint Water4All 2026 "Gestion durable des ressources en eau"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1986) ([programme info](Grant-ANR-other-instruments)) | 08 Sep 2026 | 10 Nov 2026 14:00 |
-| 🟠 Upcoming | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1983" title="Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (BiodivFuture)">Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (Bi…</a> ([programme info](Grant-ANR-other-instruments)) | 09 Sep 2026 | 16 Nov 2026 13:00 |
+| 🟢 Open | ANR | [Pré-annonce : Appel à projets Transnational Conjoint Water4All 2026 "Gestion durable des ressources en eau"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1986) ([programme info](Grant-ANR-other-instruments)) | 08 Sep 2026 | 10 Nov 2026 14:00 |
+| 🟢 Open | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1983" title="Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (BiodivFuture)">Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (Bi…</a> ([programme info](Grant-ANR-other-instruments)) | 09 Sep 2026 | 16 Nov 2026 13:00 |
 | 🟠 Upcoming | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1994" title="Pré-annonce : Quatrième appel à projets transnationaux co-financé du partenariat européen Sustainable Blue Economy Partnership (SBEP)">Pré-annonce : Quatrième appel à projets transnationaux co-financé du partenariat européen Sustainable Blue Ec…</a> ([programme info](Grant-ANR-other-instruments)) | 14 Sep 2026 | 16 Nov 2026 17:00 |
 | 🟢 Open | ANR | [France 2030 - PEPR GFM "Grands Fonds Marins" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1993) ([programme info](Grant-ANR-other-instruments)) | 21 Jul 2026 | 17 Nov 2026 11:00 |
 | 🟢 Open | ADEME | [AQACIA 2026 – Particules, ozone, produits phytopharmaceutiques et pollutions sectorielles](https://www.appelsprojetsrecherche.fr/appel/3-dsp000990) ([programme info](Grant-ADEME)) | 17 Jul 2026 | 19 Nov 2026 12:00 |
@@ -79,4 +74,4 @@ Pre-announced by the funder but without a published opening/deadline date yet �
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 07 Sep 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 14 Sep 2026. Regenerate with `python3 update_wiki.py`.*

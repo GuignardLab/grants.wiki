@@ -1,15 +1,12 @@
 # All grants
 
-All 132 calls in the database, sorted by deadline.
+All 128 calls in the database, sorted by deadline.
 
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
-| 🔴 Closed | INCa | [ChaireALCOOL](https://www.appelsprojetsrecherche.fr/appel/5-201) ([programme info](Grant-INCa)) | 07 May 2025 | 09 Sep 2025 16:00 |
-| 🔴 Closed | INCa | [PEDIAMOD](https://www.appelsprojetsrecherche.fr/appel/5-212) ([programme info](Grant-INCa)) | 05 Aug 2025 | 10 Sep 2025 17:00 |
 | 🔴 Closed | ADEME | [APR GRAINE - Production, valorisation des biomasses et préservation des écosystèmes](https://www.appelsprojetsrecherche.fr/appel/3-dsp000830) ([programme info](Grant-ADEME)) | 13 Jun 2025 | 26 Sep 2025 15:00 |
 | 🔴 Closed | INCa | [PHRC-K](https://www.appelsprojetsrecherche.fr/appel/5-211) ([programme info](Grant-INCa)) | 05 Aug 2025 | 08 Oct 2025 16:00 |
 | 🔴 Closed | INCa | [PRT-K](https://www.appelsprojetsrecherche.fr/appel/5-213) ([programme info](Grant-INCa)) | 05 Aug 2025 | 08 Oct 2025 16:00 |
-| 🔴 Closed | ANR | [4ème appel à projets transnational 2025 du Partenariat européen Clean Energy Transition (CETP)](https://www.appelsprojetsrecherche.fr/appel/1-anr-1855) ([programme info](Grant-ANR-other-instruments)) | 02 Jul 2025 | 09 Oct 2025 14:00 |
 | 🔴 Closed | FRB | [[Appel à projets - FRB / OFB-ONB] Nouveaux indicateurs pour l'Observatoire national de la biodiversité (ONB)](https://www.appelsprojetsrecherche.fr/appel/24-aap-frb-ofb-onb-indicateurs-2025) | 25 Aug 2025 | 30 Oct 2025 00:00 |
 | 🔴 Closed | INCa | [PLBIO](https://www.appelsprojetsrecherche.fr/appel/5-215) ([programme info](Grant-INCa)) | 23 Sep 2025 | 03 Nov 2025 16:00 |
 | 🔴 Closed | ANR | [Appel à projets Transnational Conjoint Water4All 2025 « Eau et santé »](https://www.appelsprojetsrecherche.fr/appel/1-anr-1869) ([programme info](Grant-ANR-other-instruments)) | 12 Sep 2025 | 13 Nov 2025 15:00 |
@@ -40,8 +37,6 @@ All 132 calls in the database, sorted by deadline.
 | 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1924" title="France 2030 - PEPR SPIN &quot;Innovations spintroniques pour un numérique frugal, agile et durable&quot; - Appel à projets 2025">France 2030 - PEPR SPIN "Innovations spintroniques pour un numérique frugal, agile et durable" - Appel à proj…</a> ([programme info](Grant-ANR-other-instruments)) | 19 Dec 2025 | 03 Mar 2026 11:00 |
 | 🔴 Closed | INCa | [PEDIA-ORI](https://www.appelsprojetsrecherche.fr/appel/5-225) ([programme info](Grant-INCa)) | 22 Jan 2026 | 05 Mar 2026 16:00 |
 | 🔴 Closed | ANR | [France 2030 - PPR "Outre-mer" - Appel à projets 2025](https://www.appelsprojetsrecherche.fr/appel/1-anr-1944) ([programme info](Grant-ANR-other-instruments)) | 06 Jan 2026 | 10 Mar 2026 11:00 |
-| 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1913" title="EP BrainHealth Call 1 : Facteurs biologiques, sociaux et environnementaux qui influent sur l'évolution de la santé cérébrale au cours de la vie – dans le domaine des troubles neurologiques, mentaux et sensoriels">EP BrainHealth Call 1 : Facteurs biologiques, sociaux et environnementaux qui influent sur l'évolution de la…</a> ([programme info](Grant-ANR-other-instruments)) | 20 Jan 2026 | 10 Mar 2026 14:00 |
-| 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1915" title="EP BrainHealth Call 2 : Facteurs biologiques, sociaux et environnementaux qui influent sur l'évolution de la santé cérébrale au cours de la vie – dans le domaine des troubles neurodégénératifs">EP BrainHealth Call 2 : Facteurs biologiques, sociaux et environnementaux qui influent sur l'évolution de la…</a> ([programme info](Grant-ANR-other-instruments)) | 20 Jan 2026 | 10 Mar 2026 14:00 |
 | 🔴 Closed | INCa | [CAD-V1](https://www.appelsprojetsrecherche.fr/appel/5-227) ([programme info](Grant-INCa)) | 16 Jan 2026 | 12 Mar 2026 16:00 |
 | 🔴 Closed | INCa | [CAD-V2](https://www.appelsprojetsrecherche.fr/appel/5-228) ([programme info](Grant-INCa)) | 16 Jan 2026 | 12 Mar 2026 16:00 |
 | 🔴 Closed | ADEME | [PACT²e – Planifier et aménager, face au changement climatique, la transition des territoires](https://www.appelsprojetsrecherche.fr/appel/3-dsp000846) ([programme info](Grant-ADEME)) | 16 Dec 2025 | 13 Mar 2026 12:00 |
@@ -75,11 +70,12 @@ All 132 calls in the database, sorted by deadline.
 | 🔴 Closed | ANR | [France 2030 : PEPR ICCARE – « Industries culturelles et créatives » - Appel à projets - 2025](https://www.appelsprojetsrecherche.fr/appel/1-anr-1922) ([programme info](Grant-ANR-other-instruments)) | 16 Dec 2025 | 16 Jul 2026 11:00 |
 | 🔴 Closed | ANR | [Appel à projets EIG Concert-Japan / Robotique IA pour des applications en environnement réel - 2027](https://www.appelsprojetsrecherche.fr/appel/1-anr-1978) ([programme info](Grant-ANR-other-instruments)) | 27 May 2026 | 22 Jul 2026 10:00 |
 | 🔴 Closed | ANR | [Montage de réseaux scientifiques européens ou internationaux (MRSEI) - Edition 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1961) ([programme info](Grant-ANR-other-instruments)) | 17 Mar 2026 | 01 Sep 2026 13:00 |
-| 🟢 Open | ANR | [France 2030 - PEPR SVA "Sélection Végétale Avancée" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1973) ([programme info](Grant-ANR-other-instruments)) | 30 Apr 2026 | 08 Sep 2026 11:00 |
-| 🟢 Open | INCa | [MTI-ONCOPED](https://www.appelsprojetsrecherche.fr/appel/5-250) ([programme info](Grant-INCa)) | 17 Jun 2026 | 08 Sep 2026 16:00 |
-| 🟢 Open | INCa | [PEDIASEQ](https://www.appelsprojetsrecherche.fr/appel/5-258) ([programme info](Grant-INCa)) | 01 Jul 2026 | 08 Sep 2026 16:00 |
-| 🟢 Open | ANRS-MIE | [PEPR MIE 2026](https://www.appelsprojetsrecherche.fr/appel/2-9007252) | 08 Jun 2026 | 08 Sep 2026 23:59 |
-| 🟢 Open | ANR | [Tremplin – ERC Starting Grant (T-ERC StG) 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-2000) ([programme info](Grant-ANR-other-instruments)) | 31 Jul 2026 | 10 Sep 2026 13:00 |
+| 🔴 Closed | ANR | [France 2030 - PEPR SVA "Sélection Végétale Avancée" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1973) ([programme info](Grant-ANR-other-instruments)) | 30 Apr 2026 | 08 Sep 2026 11:00 |
+| 🔴 Closed | INCa | [MTI-ONCOPED](https://www.appelsprojetsrecherche.fr/appel/5-250) ([programme info](Grant-INCa)) | 17 Jun 2026 | 08 Sep 2026 16:00 |
+| 🔴 Closed | INCa | [PEDIASEQ](https://www.appelsprojetsrecherche.fr/appel/5-258) ([programme info](Grant-INCa)) | 01 Jul 2026 | 08 Sep 2026 16:00 |
+| 🔴 Closed | ANRS-MIE | [PEPR MIE 2026](https://www.appelsprojetsrecherche.fr/appel/2-9007252) | 08 Jun 2026 | 08 Sep 2026 23:59 |
+| 🔴 Closed | ANR | [Tremplin – ERC Starting Grant (T-ERC StG) 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-2000) ([programme info](Grant-ANR-other-instruments)) | 31 Jul 2026 | 10 Sep 2026 13:00 |
+| 🔴 Closed | INCa | [CLIPP LABEL-GE](https://www.appelsprojetsrecherche.fr/appel/5-256) ([programme info](Grant-INCa)) | 07 Sep 2026 | 10 Sep 2026 16:00 |
 | 🟢 Open | ANR | [AMI ASTRID Extrêmes Climatiques - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1981) ([programme info](Grant-ANR-other-instruments)) | 04 Jun 2026 | 15 Sep 2026 15:00 |
 | 🟢 Open | ANRS-MIE | [2027-1](https://www.appelsprojetsrecherche.fr/appel/2-9021101) | 15 Jun 2026 | 15 Sep 2026 23:59 |
 | 🟢 Open | ANRS-MIE | [2027-1](https://www.appelsprojetsrecherche.fr/appel/2-9021102) | 15 Jun 2026 | 15 Sep 2026 23:59 |
@@ -92,8 +88,8 @@ All 132 calls in the database, sorted by deadline.
 | 🟢 Open | INCa | [PHRC-K](https://www.appelsprojetsrecherche.fr/appel/5-257) ([programme info](Grant-INCa)) | 24 Jul 2026 | 08 Oct 2026 16:00 |
 | 🟢 Open | ANR | [AAPG - Appel à projets générique 2027](https://www.appelsprojetsrecherche.fr/appel/1-anr-1991) ([programme info](Grant-ANR-AAPG-Appel-a-projets-generique)) | 16 Jul 2026 | 13 Oct 2026 17:00 |
 | 🟢 Open | ANR | [France 2030 - PEPR PROPSY – "Psychiatrie de précision" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1985) ([programme info](Grant-ANR-other-instruments)) | 24 Jun 2026 | 10 Nov 2026 11:00 |
-| 🟠 Upcoming | ANR | [Pré-annonce : Appel à projets Transnational Conjoint Water4All 2026 "Gestion durable des ressources en eau"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1986) ([programme info](Grant-ANR-other-instruments)) | 08 Sep 2026 | 10 Nov 2026 14:00 |
-| 🟠 Upcoming | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1983" title="Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (BiodivFuture)">Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (Bi…</a> ([programme info](Grant-ANR-other-instruments)) | 09 Sep 2026 | 16 Nov 2026 13:00 |
+| 🟢 Open | ANR | [Pré-annonce : Appel à projets Transnational Conjoint Water4All 2026 "Gestion durable des ressources en eau"](https://www.appelsprojetsrecherche.fr/appel/1-anr-1986) ([programme info](Grant-ANR-other-instruments)) | 08 Sep 2026 | 10 Nov 2026 14:00 |
+| 🟢 Open | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1983" title="Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (BiodivFuture)">Pré-annonce : Ecosystèmes nouveaux : biodiversité, conséquences socio-écologiques et trajectoires futures (Bi…</a> ([programme info](Grant-ANR-other-instruments)) | 09 Sep 2026 | 16 Nov 2026 13:00 |
 | 🟠 Upcoming | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1994" title="Pré-annonce : Quatrième appel à projets transnationaux co-financé du partenariat européen Sustainable Blue Economy Partnership (SBEP)">Pré-annonce : Quatrième appel à projets transnationaux co-financé du partenariat européen Sustainable Blue Ec…</a> ([programme info](Grant-ANR-other-instruments)) | 14 Sep 2026 | 16 Nov 2026 17:00 |
 | 🟢 Open | ANR | [France 2030 - PEPR GFM "Grands Fonds Marins" - Appel à projets - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1993) ([programme info](Grant-ANR-other-instruments)) | 21 Jul 2026 | 17 Nov 2026 11:00 |
 | 🟢 Open | ADEME | [AQACIA 2026 – Particules, ozone, produits phytopharmaceutiques et pollutions sectorielles](https://www.appelsprojetsrecherche.fr/appel/3-dsp000990) ([programme info](Grant-ADEME)) | 17 Jul 2026 | 19 Nov 2026 12:00 |
@@ -139,4 +135,4 @@ All 132 calls in the database, sorted by deadline.
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 07 Sep 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 14 Sep 2026. Regenerate with `python3 update_wiki.py`.*
