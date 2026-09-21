@@ -1,9 +1,14 @@
 # Closed calls
 
-72 closed calls, most recently closed first. Useful to spot recurring annual calls.
+77 closed calls, most recently closed first. Useful to spot recurring annual calls.
 
 | Status | Funder | Call | Opens | Deadline |
 | --- | --- | --- | --- | --- |
+| 🔴 Closed | ANR | [France 2030 - PEPR MOBIDEC : "Digitalisation et décarbonation des mobilités" - Appel à projets – 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1990) ([programme info](Grant-ANR-other-instruments)) | 01 Jul 2026 | 17 Sep 2026 11:00 |
+| 🔴 Closed | ANR | <a href="https://www.appelsprojetsrecherche.fr/appel/1-anr-1980" title="France 2030 - PEPR Climat TRACCS &quot;Transformer la modélisation du climat pour les services climatiques&quot; - Appel à projets - 2026">France 2030 - PEPR Climat TRACCS "Transformer la modélisation du climat pour les services climatiques" - Appe…</a> ([programme info](Grant-ANR-other-instruments)) | 28 May 2026 | 17 Sep 2026 11:00 |
+| 🔴 Closed | ANRS-MIE | [2027-1](https://www.appelsprojetsrecherche.fr/appel/2-9021101) | 15 Jun 2026 | 15 Sep 2026 23:59 |
+| 🔴 Closed | ANRS-MIE | [2027-1](https://www.appelsprojetsrecherche.fr/appel/2-9021102) | 15 Jun 2026 | 15 Sep 2026 23:59 |
+| 🔴 Closed | ANR | [AMI ASTRID Extrêmes Climatiques - 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-1981) ([programme info](Grant-ANR-other-instruments)) | 04 Jun 2026 | 15 Sep 2026 15:00 |
 | 🔴 Closed | INCa | [CLIPP LABEL-GE](https://www.appelsprojetsrecherche.fr/appel/5-256) ([programme info](Grant-INCa)) | 07 Sep 2026 | 10 Sep 2026 16:00 |
 | 🔴 Closed | ANR | [Tremplin – ERC Starting Grant (T-ERC StG) 2026](https://www.appelsprojetsrecherche.fr/appel/1-anr-2000) ([programme info](Grant-ANR-other-instruments)) | 31 Jul 2026 | 10 Sep 2026 13:00 |
 | 🔴 Closed | ANRS-MIE | [PEPR MIE 2026](https://www.appelsprojetsrecherche.fr/appel/2-9007252) | 08 Jun 2026 | 08 Sep 2026 23:59 |
@@ -79,4 +84,4 @@
 
 
 ---
-*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 14 Sep 2026. Regenerate with `python3 update_wiki.py`.*
+*Data source: [appelsprojetsrecherche.fr](https://www.appelsprojetsrecherche.fr/) — last refreshed on 21 Sep 2026. Regenerate with `python3 update_wiki.py`.*
